@@ -8,6 +8,58 @@ The live WordPress site has been injected with gambling/casino spam posts (1xBet
 - After switching over, **change the cPanel password, all FTP and database passwords, and the email account passwords.** Then remove the old WordPress files (keep an offline backup).
 - The new site already returns `410 Gone` for the spam URLs, so search engines will drop them.
 
+## Recommended: GitHub releases with "Deploy HEAD Commit"
+
+The site is built and tested on GitHub, not on the server. Every push to `main` runs **Build cPanel release** (`.github/workflows/cpanel-release.yml`):
+
+1. Lint, typecheck, and a self-contained production build on Linux.
+2. The packaged site is started on **AlmaLinux 8.10 with GLIBC 2.28, Node.js 22.23.4 and the 8 GiB memory limit**, against a throw-away **MariaDB 10.11**. The smoke test (`deploy/cpanel-smoke.mjs`) checks that the database is set up, then checks the pages, menus, blog, CMS sign-in, image resizing, redirects, the 410 spam pages and the security headers.
+3. Only then is the archive published as a (private) release for that exact commit.
+
+On the server, cPanel's **Deploy HEAD Commit** runs `deploy/cpanel.cjs` (via `.cpanel.yml`): it downloads that release, checks its checksum and commit, unpacks it into `~/mhgroup-app/releases/`, switches the live site to it (keeping the previous one), and restarts Passenger. Nothing is compiled on the server, and no terminal commands are needed: on start the site creates any missing database tables, the first admin account, and, for a brand-new site, loads the original pages, menus and blog posts (`src/instrumentation.ts`).
+
+### One-time setup
+
+1. **GitHub → repository Settings → Secrets and variables → Actions → Variables:** add `SITE_URL` = `https://mhgroup.com.pk` (used for canonical links and the sitemap).
+2. **A read-only download token** (the repository is private): GitHub → your profile → Settings → Developer settings → **Fine-grained tokens** → Generate. Repository access: *Only select repositories* → `MHGroup`; Permissions → Repository → **Contents: Read-only**; pick an expiry and renew it before it ends. On the server, in File Manager (with hidden files shown), create the file `/home/<account>/.config/mhgroup-deploy/github-token` containing only the token, and set its permissions to **600**. It stays outside `public_html` and every release.
+3. **Database:** cPanel → **MySQL® Databases**: create a database and a user with a strong password, and add the user to the database with **All Privileges**.
+4. **Clone the repository:** cPanel → **SSH Access → Manage SSH Keys**: generate a key, then add its public key in GitHub → repository **Settings → Deploy keys** (read-only). Then cPanel → **Git™ Version Control → Create**: Clone URL `git@github.com:pakiwebhost-collab/MHGroup.git`, Repository Path `repositories/MHGroup`. Check the branch is `main`.
+5. **Wait for the release:** in GitHub → **Actions**, the *Build cPanel release* run for the latest commit must be green (about 10 minutes).
+6. **Deploy:** Git Version Control → **Manage → Pull or Deploy → Update from Remote**, then **Deploy HEAD Commit**. This creates `~/mhgroup-app`.
+7. **Register the app:** cPanel → **Software → Application Manager → Register Application**: your domain, base URL `/`, Application Path `mhgroup-app`, environment **Production**. Add these environment variables:
+
+   | Variable | Value |
+   |---|---|
+   | `DB_HOST` | `localhost` |
+   | `DB_PORT` | `3306` |
+   | `DB_NAME` / `DB_USER` / `DB_PASSWORD` | from step 3 |
+   | `ADMIN_EMAIL` / `ADMIN_PASSWORD` | the first CMS administrator (password 12+ characters). Remove `ADMIN_PASSWORD` after the first sign-in. |
+   | `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM`, `CONTACT_TO` | see “Email for the contact form” below |
+   | `NODE_OPTIONS` | `--disable-wasm-trap-handler` |
+   | `UPLOAD_DIR` (optional) | an absolute path for CMS uploads. Default: `/home/<account>/mhgroup-app/storage/uploads`, which survives deployments. |
+
+8. **Check the live site:** the home page, a service page, the blog, `/admin/` sign-in, and saving a change in the CMS.
+
+If you used the older method below before, move the CMS uploads from the old app's `storage/uploads` into `~/mhgroup-app/storage/uploads` (or point `UPLOAD_DIR` at them). The database stays as it is.
+
+### Updating the site
+
+Code changes: push to `main`, wait for the green *Build cPanel release* run for that commit, then **Update from Remote → Deploy HEAD Commit**. Content changes (pages, menus, posts, SEO settings) are made in the CMS and need no deployment.
+
+To undo a code change, push a revert commit and deploy it the same way. Database tables are only ever added, never changed, so older code keeps working with the database.
+
+### If something goes wrong
+
+- **Deploy says the release is missing:** the workflow for that commit hasn't finished or failed (GitHub → Actions), or the token in step 2 is missing, expired or lacks access.
+- **Deploy log:** File Manager, hidden files shown: `/home/<account>/.cpanel/logs/vc_*_git_deploy.log` (and `user_task_runner.log` if the task seems stuck).
+- **“A deployment is already running”:** wait for it to end; if a previous deploy was interrupted, delete `~/mhgroup-app/.deploy-lock` and deploy again.
+- **Site shows an error after deploying:** Application Manager and the app's `logs/` for start-up errors. A database problem is logged as `[setup] Database setup failed: …`; check the `DB_*` variables.
+- Check that GitHub's commit (HEAD) matches **Last Deployed SHA** in Git Version Control.
+
+## Alternative: build on the server
+
+The original method, kept for reference: upload the code, install and build on the server, start `server.js`. Use the method above instead unless it isn't possible.
+
 ## Server compatibility: GLIBC 2.28
 
 This project is set up to run on a server with **GLIBC 2.28** (RHEL, AlmaLinux, Rocky or CloudLinux 8, which is typical for cPanel). Leave GLIBC as it is. Check the server with `ldd --version`.

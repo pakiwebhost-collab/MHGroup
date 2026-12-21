@@ -4,7 +4,9 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { execute } from "./db";
 
-export const UPLOAD_DIR = path.resolve(process.cwd(), process.env.UPLOAD_DIR || "storage/uploads");
+// A relative UPLOAD_DIR is resolved from the working directory. (Not written as process.cwd():
+// that makes the standalone build's file tracing copy the whole project into the release.)
+export const UPLOAD_DIR = path.resolve(process.env.UPLOAD_DIR || "storage/uploads");
 export const MAX_UPLOAD_BYTES = 5 * 1024 * 1024;
 
 const TYPES: Record<string, { ext: string; magic: (b: Buffer) => boolean }> = {

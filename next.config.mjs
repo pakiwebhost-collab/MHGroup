@@ -14,8 +14,19 @@ const securityHeaders = [
   { key: "Strict-Transport-Security", value: "max-age=31536000; includeSubDomains" },
 ];
 
+// `CPANEL_BUILD=1 npm run build` (the GitHub release workflow) makes a self-contained server in
+// .next/standalone for the cPanel deployment; a normal build is unchanged. (No
+// outputFileTracingExcludes: in Next 16.5 they also apply to the server's own trace and dropped
+// files it needs. The workflow checks the archive holds no .env file or uploads instead.)
+const cpanelBuild = process.env.CPANEL_BUILD === "1";
+
 /** @type {import("next").NextConfig} */
 const nextConfig = {
+  ...(cpanelBuild
+    ? {
+        output: "standalone",
+      }
+    : {}),
   // WordPress URLs all end with a trailing slash — keep them identical for SEO.
   trailingSlash: true,
   poweredByHeader: false,
@@ -27,7 +38,8 @@ const nextConfig = {
     unoptimized: process.env.NEXT_IMAGE_UNOPTIMIZED === "1",
     remotePatterns: [{ protocol: "https", hostname: "img.youtube.com" }, { protocol: "https", hostname: "i.ytimg.com" }],
   },
-  serverExternalPackages: ["mysql2", "sharp", "nodemailer", "bcryptjs"],
+  // Kept as real packages (not bundled): native or large, and the database setup script uses them.
+  serverExternalPackages: ["mysql2", "sharp", "nodemailer", "bcryptjs", "sanitize-html", "htmlparser2"],
   experimental: {
     serverActions: { bodySizeLimit: "8mb" },
     useWasmBinary: needsWasmSwc(),

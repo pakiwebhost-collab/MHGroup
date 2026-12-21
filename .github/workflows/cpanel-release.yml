@@ -1,0 +1,127 @@
+name: Build cPanel release
+
+# Builds the site on Linux, tests the packaged runtime on the server's platform (AlmaLinux 8.10,
+# GLIBC 2.28, Node.js 22.23.4, 8 GiB address-space limit) against a throw-away MariaDB 10.11,
+# then attaches it to a release for this exact commit. cPanel's "Deploy HEAD Commit" installs it.
+# The repository is private, so the release and its files are private too.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cpanel-release-${{ github.sha }}
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+      RELEASE_ASSET: nextjs-linux-x64.tar.gz
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22.23.4'
+          cache: npm
+
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+
+      - name: Build the standalone server
+        env:
+          CPANEL_BUILD: '1'
+          NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL }}
+        run: npm run build
+
+      - name: Package the runtime and deploy it to a test directory
+        run: |
+          standalone=.next/standalone
+          test -f "$standalone/server.js"
+          mkdir -p "$standalone/public" "$standalone/.next/static" "$standalone/db" "$standalone/content" "$RUNNER_TEMP/assets"
+          cp -a public/. "$standalone/public/"
+          cp -a .next/static/. "$standalone/.next/static/"
+          # Used on first start to create the tables and load the original pages, menus and posts.
+          cp db/schema.sql "$standalone/db/"
+          cp content/cms-seed.json "$standalone/content/"
+          cp -a content/posts "$standalone/content/"
+          printf '%s\n' "$GITHUB_SHA" > "$standalone/RELEASE_COMMIT"
+          tar --exclude='./storage' --exclude='./node_modules/@next/swc-*' \
+            -czf "$RUNNER_TEMP/assets/$RELEASE_ASSET" -C "$standalone" .
+          tar -tzf "$RUNNER_TEMP/assets/$RELEASE_ASSET" > "$RUNNER_TEMP/release-files.txt"
+          if grep -E '(^|/)(\.env(\.[^/]*)?|next-swc\.[^/]+\.node)$|(^|/)storage/' "$RUNNER_TEMP/release-files.txt"; then
+            echo 'Unexpected environment file, upload folder or native SWC compiler in the runtime archive.' >&2
+            exit 1
+          fi
+          (cd "$RUNNER_TEMP/assets" && sha256sum "$RELEASE_ASSET" > "$RELEASE_ASSET.sha256")
+          node deploy/cpanel.cjs "$RUNNER_TEMP/cpanel-smoke" "$GITHUB_REPOSITORY" "$RUNNER_TEMP/assets"
+
+      - name: Test AlmaLinux 8.10 with GLIBC 2.28, an 8 GiB address-space limit and MariaDB 10.11
+        env:
+          NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL }}
+          CPANEL_SMOKE_PATH: ${{ vars.CPANEL_SMOKE_PATH }}
+        run: |
+          # Throw-away database and test-only credentials, on a network with no internet access.
+          db_password="$(openssl rand -hex 16)"
+          admin_password="$(openssl rand -hex 16)"
+          docker network create --internal smoke
+          docker run -d --name db --network smoke \
+            -e MARIADB_DATABASE=mhgroup -e MARIADB_USER=mhgroup -e MARIADB_PASSWORD="$db_password" \
+            -e MARIADB_RANDOM_ROOT_PASSWORD=1 mariadb:10.11
+          for i in $(seq 1 60); do
+            docker exec db healthcheck.sh --connect --innodb_initialized && break
+            sleep 2
+          done
+          docker exec db healthcheck.sh --connect --innodb_initialized
+          docker run --rm --network smoke --user "$(id -u):$(id -g)" \
+            -e NEXT_PUBLIC_SITE_URL -e CPANEL_SMOKE_PATH \
+            -e DB_HOST=db -e DB_PORT=3306 -e DB_USER=mhgroup -e DB_PASSWORD="$db_password" -e DB_NAME=mhgroup \
+            -e ADMIN_EMAIL=ci@example.test -e ADMIN_PASSWORD="$admin_password" \
+            -v "$(command -v node):/usr/local/bin/node:ro" \
+            -v "$RUNNER_TEMP/cpanel-smoke:/app" \
+            -v "$GITHUB_WORKSPACE/deploy/cpanel-smoke.mjs:/cpanel-smoke.mjs:ro" \
+            almalinux:8.10 bash -euc '
+              test "$(getconf GNU_LIBC_VERSION)" = "glibc 2.28"
+              test "$(node --version)" = "v22.23.4"
+              ulimit -v 8388608
+              printf "%s / %s / virtual memory limit %s KiB\n" "$(getconf GNU_LIBC_VERSION)" "$(node --version)" "$(ulimit -v)"
+              UPLOAD_DIR="$(mktemp -d)" node --disable-wasm-trap-handler /cpanel-smoke.mjs /app
+            '
+          docker rm -f db
+
+      - name: Publish the verified release for this commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="cpanel-$GITHUB_SHA"
+          if gh release view "$tag" > /dev/null 2>&1; then
+            echo "The verified release for this commit already exists."
+            exit 0
+          fi
+          gh release create "$tag" \
+            "$RUNNER_TEMP/assets/$RELEASE_ASSET" "$RUNNER_TEMP/assets/$RELEASE_ASSET.sha256" \
+            --target "$GITHUB_SHA" --title "cPanel ${GITHUB_SHA:0:12}" \
+            --notes "Verified on AlmaLinux 8.10, GLIBC 2.28, Node.js 22.23.4 and MariaDB 10.11." \
+            --prerelease --latest=false
+
+      - name: Verify the published download using the cPanel deploy script
+        env:
+          # The same private-download path the server uses (with its own read-only token).
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in 1 2 3; do
+            if node --disable-wasm-trap-handler deploy/cpanel.cjs "$RUNNER_TEMP/cpanel-download" "$GITHUB_REPOSITORY"; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1

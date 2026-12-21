@@ -52,4 +52,6 @@ npm run dev                       # http://localhost:3000, CMS at /admin/
   - Settings live in `site_settings`. The site reads them through a cached loader (`src/lib/seo-settings.ts`). Saving clears that cache and refreshes every page, so changes are live straight away.
   - Third-party code is only added to public pages (`src/app/(site)/layout.tsx`), never to the CMS.
 
+- **Deployment** (cPanel VPS): GitHub Actions builds and tests each commit (`.github/workflows/cpanel-release.yml`); cPanel’s “Deploy HEAD Commit” installs it (`.cpanel.yml`, `deploy/cpanel.cjs`, Passenger entry `app.js`). On start the site creates missing tables and, on a new site, loads the original content (`src/instrumentation.ts`, `scripts/db-setup.mjs`).
+
 See [DEPLOYMENT.md](DEPLOYMENT.md) for going live on cPanel.

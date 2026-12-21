@@ -1,0 +1,9 @@
+---
+# cPanel Git Version Control → Manage → Pull or Deploy → "Deploy HEAD Commit" runs this.
+# It downloads the release that GitHub Actions built and tested for the checked-out commit,
+# verifies it, and switches the live site (~/mhgroup-app) to it. Nothing is built on the server.
+deployment:
+  tasks:
+    - >-
+      /opt/cpanel/ea-nodejs22/bin/node --disable-wasm-trap-handler deploy/cpanel.cjs
+      "$HOME/mhgroup-app" "pakiwebhost-collab/MHGroup"
