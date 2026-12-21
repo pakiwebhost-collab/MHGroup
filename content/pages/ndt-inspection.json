@@ -1,0 +1,151 @@
+{
+ "id": 786,
+ "slug": "ndt-inspection",
+ "route": "/ndt-inspection/",
+ "title": "NDT Inspection",
+ "modified": "2026-01-16T21:45:10",
+ "seo": {
+  "title": "NDT Inspection Services in Pakistan | NDT Service Provider",
+  "description": "Offering ultrasonic, radiographic, and visual NDT inspection services across Pakistan with accredited expertise and equipment.",
+  "canonical": "https://mhgroup.com.pk/ndt-inspection/",
+  "robots": "index, follow",
+  "ogTitle": "NDT Inspection",
+  "ogDescription": "Offering ultrasonic, radiographic, and visual NDT inspection services across Pakistan with accredited expertise and equipment.",
+  "ogImage": "/wp-content/uploads/2023/12/NDT-Inspection.png",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-01-16T21:45:10+00:00"
+ },
+ "banner": "/wp-content/uploads/2025/09/Done-Magnetic-Testing-2-800.jpg",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "NDT Inspection"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/12/NDT-Inspection.png",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "NDT Inspection by MH Engineering Private Limited"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Reliable NDT Inspection Solutions"
+  },
+  {
+   "type": "html",
+   "html": "<p>MH Engineering Private Limited delivers professional Non-Destructive Testing (NDT) solutions to help industries maintain safety, reliability, and compliance. Our inspection services support sectors such as oil and gas, power generation, manufacturing, and construction, enabling early detection of flaws and defects before they escalate into costly or hazardous failures.</p> <p>We utilize advanced NDT technologies and certified expertise to ensure precise, dependable results that enhance asset performance and extend service life.</p> <h4>Ultrasonic Testing (UT)</h4> <p>Ultrasonic Testing is a versatile method used for detecting internal flaws and measuring material thickness. Our experts employ advanced Ultrasonic Flaw Detectors to identify cracks, corrosion, and discontinuities in metals and composites. This high-precision, non-destructive technique delivers accurate results without compromising the integrity of the inspected components.</p> <h4>Phased Array Ultrasonic Testing (PAUT)</h4> <p>As part of our advanced ultrasonic services, Phased Array Ultrasonic Testing (PAUT) provides enhanced imaging and defect characterization capabilities. Using multiple ultrasonic elements and electronic beam steering, PAUT allows detailed visualization of welds, forgings, and complex geometries, ensuring comprehensive coverage. This modern approach improves inspection speed, accuracy, and data recording, making it ideal for critical structural assessments.</p> <h4>Magnetic Particle Inspection (MPI)</h4> <p>For detecting <strong>surface and near-surface defects</strong>, MH Engineering Private Limited Offers Magnetic Particle Inspection (MPI). This method is highly effective for ferromagnetic materials, helping identify cracks, seams, and laps that are invisible to the naked eye. Our MPI inspection services are widely valued for their <strong>speed, cost-effectiveness, and reliability</strong>, especially in routine maintenance and safety inspections.</p> <h4>Dye Penetrant Testing (DPT)</h4> <p>Dye Penetrant Testing (DPT) is a simple yet highly effective NDT method for revealing surface-breaking defects in non-porous materials such as metals, ceramics, and plastics. Our technicians use fluorescent and visible dye penetrants to identify cracks, porosity, or laps on surfaces where visual examination alone is insufficient. DPT is especially useful in non-magnetic materials where MPI cannot be applied.</p>"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Certified experts in NDT in Pakistan with years of experience across multiple sectors."
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Advanced inspection tools, including modern Ultrasonic Flaw Detector systems."
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Reliable and timely reporting to support maintenance planning and compliance audits."
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Customized solutions for pipelines, pressure vessels, welds, and structural components."
+  },
+  {
+   "type": "html",
+   "html": "<p>At MH Engineering Private Limited, we believe effective NDT Inspection is not just about defect detection it is about safety, reducing downtime, and optimizing asset performance.</p><h2>Get in Touch</h2><p>Looking for dependable NDT inspection services in Pakistan? Contact MH Engineering Private Limited today to discuss your inspection needs. Our team is ready to provide industry-leading <strong>UT Inspection</strong>, MPI Inspection, and more to help you maintain safety and reliability across your operations.</p>"
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "NDT Inspection",
+     "href": "/ndt-inspection/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Lifting Equipment & Accessories",
+     "href": "/lifting-equipment-accessories-inspection/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Fork Lifter & Mobile Crane Inspection",
+     "href": "/fork-lifter-mobile-crane-inspection/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "OCTG Inspection",
+     "href": "/octg-inspection/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Drop Objects Survey",
+     "href": "/drop-objects-survey/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Drilling Rig Inspection",
+     "href": "/drilling-rig-inspection/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Phase-Array Inspection",
+     "href": "/phase-array-inspection/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Rope Access",
+     "href": "/rope-access/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Earth Moving Machinery Inspection",
+     "href": "/earth-moving-machinery-inspection/"
+    }
+   ]
+  }
+ ]
+}

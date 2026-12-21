@@ -1,0 +1,111 @@
+{
+ "id": 1212,
+ "slug": "contact-us",
+ "route": "/contact-us/",
+ "title": "Contact Us",
+ "modified": "2026-02-01T18:17:55",
+ "seo": {
+  "title": "Contact Us - MHGroup",
+  "description": "",
+  "canonical": "https://mhgroup.com.pk/contact-us/",
+  "robots": "index, follow",
+  "ogTitle": "Contact Us",
+  "ogDescription": "Contact Us Get In Touch With Us! Want to get in touch? We’d love to hear from you. Here’s how you can reach us…  Head Office Phone The line is open 24/7, 365 days a year Head Office: Office # 301, Park View Building, Block 13-A Opp. Expo Center, Gulshan-e-Iqbal, Karachi.Pakistan. LAB – MH Engineering […]",
+  "ogImage": null,
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-02-01T18:17:55+00:00"
+ },
+ "banner": "/wp-content/uploads/2023/10/banner01-1.jpg",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "Contact Us"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Get In Touch With Us!"
+  },
+  {
+   "type": "html",
+   "html": "<p>Want to get in touch? We’d love to hear from you. Here’s how you can reach us…&nbsp;</p>"
+  },
+  {
+   "type": "html",
+   "html": "<p>Head Office Phone</p>"
+  },
+  {
+   "type": "html",
+   "html": "<p>The line is open 24/7, 365 days a year</p>"
+  },
+  {
+   "type": "html",
+   "html": "<p>Head Office:</p>"
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Office # 301, Park View Building, Block 13-A Opp. Expo Center, Gulshan-e-Iqbal, Karachi.Pakistan.",
+     "href": "/"
+    }
+   ]
+  },
+  {
+   "type": "html",
+   "html": "<p>LAB – MH Engineering Pvt Ltd:</p>"
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Office # C-9, Farah Center, Block 13-C, Gulshan e Iqbal, Karachi.",
+     "href": "/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "(+92) 213 4819992",
+     "href": "/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "info@mhgroup.com.pk",
+     "href": "/"
+    }
+   ]
+  },
+  {
+   "type": "unknown",
+   "widget": "social-icons",
+   "text": "Facebook Linkedin-in"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Drop Us A Message"
+  },
+  {
+   "type": "html",
+   "html": "<p>We’d love to hear from you! Drop us a message and we’ll get back to you as soon as possible.&nbsp;</p>"
+  },
+  {
+   "type": "unknown",
+   "widget": "elementskit-contact-form7",
+   "text": "Thank you for your message. It has been sent. Your name Your email Subject Your message (optional) Thank you for your message. It has been sent."
+  },
+  {
+   "type": "unknown",
+   "widget": "google_maps"
+  }
+ ]
+}

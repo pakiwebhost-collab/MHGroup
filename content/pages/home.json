@@ -1,0 +1,393 @@
+{
+ "id": 5694,
+ "slug": "home",
+ "route": "/",
+ "title": "Home",
+ "modified": "2026-03-10T12:54:43",
+ "seo": {
+  "title": "Engineering Solution & Consultancy Company in Karachi Pakistan",
+  "description": "MHGroup offers expert engineering consultancy, logistics, and marketing services across Pakistan and the Middle East.",
+  "canonical": "https://mhgroup.com.pk/",
+  "robots": "index, follow",
+  "ogTitle": "Home",
+  "ogDescription": "MHGroup offers expert engineering consultancy, logistics, and marketing services across Pakistan and the Middle East.",
+  "ogImage": "/wp-content/uploads/2023/08/1.webp",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-03-10T12:54:43+00:00"
+ },
+ "banner": "/wp-content/uploads/2024/11/bg-section-01.png",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "One Roof for Training, Calibration,  Inspection & Logistic Services"
+  },
+  {
+   "type": "html",
+   "html": "<p>Engineering Solutions with Expertise and Integrity</p>"
+  },
+  {
+   "type": "unknown",
+   "widget": "ha-creative-button",
+   "text": "Details"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Our Core Services"
+  },
+  {
+   "type": "html",
+   "html": "<p>Providing services for last 19 years with the guiding principles of commitment, care and vision with a genuine concern for the community.</p>"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "MH Engineering",
+   "href": "/mh-engineering/"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/08/1.webp",
+   "alt": ""
+  },
+  {
+   "type": "button",
+   "text": "Want to  Know More",
+   "href": "/mh-engineering/"
+  },
+  {
+   "type": "heading",
+   "level": 6,
+   "text": "MH Logistics",
+   "href": "/mh-logistics/"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/08/2.webp",
+   "alt": ""
+  },
+  {
+   "type": "button",
+   "text": "Want to  Know More",
+   "href": "/mh-logistics/"
+  },
+  {
+   "type": "heading",
+   "level": 6,
+   "text": "MH Marketing",
+   "href": "/mh-marketing/"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/08/3.webp",
+   "alt": ""
+  },
+  {
+   "type": "button",
+   "text": "Want to  Know More",
+   "href": "/mh-marketing/"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "What We Offer For You"
+  },
+  {
+   "type": "button",
+   "text": "More Service",
+   "href": "/services/"
+  },
+  {
+   "type": "feature",
+   "title": "Lifting Equipment & Accessories",
+   "text": "Our technicians inspect and certify your Lifting Equipment and Accessories according to The Lifting Equipment…",
+   "href": "/lifting-equipment-accessories-inspection/"
+  },
+  {
+   "type": "feature",
+   "title": "Project Logistics",
+   "text": "At MHL, we are committed to offering customers a quality experience throughout our association with them...",
+   "href": "/project-logistics/"
+  },
+  {
+   "type": "feature",
+   "title": "Event Management",
+   "text": "MHM offers strategic objective oriented planning, innovative development and design, and execution of events…",
+   "href": "/event-management/"
+  },
+  {
+   "type": "feature",
+   "title": "Pressure Calibration",
+   "text": "The efficient calibration of today’s sophisticated measuring equipment is an essential function in any industry…",
+   "href": "/pressure-calibration/"
+  },
+  {
+   "type": "feature",
+   "title": "Door-to-Door Transit Logistics",
+   "text": "Being EXW, DDU & DDP Shipment specialists, we are with you right from picking up cargo…",
+   "href": "/door-to-door-logistics/"
+  },
+  {
+   "type": "feature",
+   "title": "Marketing Services",
+   "text": "MH Marketing Services is a global provider of integrated consumer insights, targeting, data quality…",
+   "href": "/mh-marketing-services/"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "More than 19 Years of Working Experience"
+  },
+  {
+   "type": "counter",
+   "value": "180",
+   "suffix": "+",
+   "title": "Projects Completed"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/07/bizcorp-home01-box02-shape-img.jpg",
+   "alt": ""
+  },
+  {
+   "type": "counter",
+   "value": "30",
+   "suffix": "+",
+   "title": "Workers Employed"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/07/bizcorp-home01-box02-shape-img.jpg",
+   "alt": ""
+  },
+  {
+   "type": "counter",
+   "value": "4",
+   "suffix": "",
+   "title": "Awards Winning"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/07/bizcorp-home01-box02-shape-img.jpg",
+   "alt": ""
+  },
+  {
+   "type": "counter",
+   "value": "175",
+   "suffix": "+",
+   "title": "Satisfied Customers"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "MH Engineering Private Limited – Your Trusted Partner For Engineering Solutions In Karachi And All Over Pakistan"
+  },
+  {
+   "type": "html",
+   "html": "<p>At MH Engineering Private Limited, we stand among the top engineering companies in Pakistan, delivering reliable and innovative solutions that cater to industries across the country. As a leading <strong>engineering services company in Pakistan</strong>, we provide unmatched expertise in engineering consultancy, <strong>inspection</strong>, <strong>calibration</strong>, <strong>training</strong>, and <strong>maintenance services</strong>. Our commitment lies in shaping long-term partnerships, supporting industrial growth, and offering tailored solutions that address complex challenges with efficiency and precision. With our headquarters in Karachi, MH Engineering Private Limited is proud to be recognized as one of the most dependable engineering firms in Pakistan.</p>"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Engineering Solutions with Expertise and Integrity"
+  },
+  {
+   "type": "html",
+   "html": "<p>MH Engineering Private Limited has built its reputation by offering cutting-edge<strong> engineering solutions in Karachi </strong>and all over Pakistan that align with international standards. Over the years, we have become a trusted engineering consultancy with a diverse portfolio that spans multiple industries, including oil and gas, power, petrochemicals, construction, and transportation.</p><p>What makes us different from other<strong> engineering firms in Pakistan</strong> is our deep focus on client needs. From initial project consultancy to execution and quality assurance, every stage is handled with precision. Our highly skilled professionals strive to make sure that projects are completed within timelines while meeting safety and compliance standards.</p>"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2023-10-16-at-1.50.33-PM.webp",
+   "alt": ""
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2023-10-16-at-1.50.32-PM.webp",
+   "alt": ""
+  },
+  {
+   "type": "html",
+   "html": "<p>As a progressive engineering services company in Pakistan, we emphasize innovation, sustainability, and customer satisfaction. Our network extends beyond Karachi, reaching clients across the nation, allowing us to serve both large-scale enterprises and small-to-medium businesses. By offering multi-disciplinary services under one umbrella, MH Engineering Private Limited simplifies project execution and delivers value-driven outcomes.</p><p>With a legacy built on trust and forward-thinking strategies, MH Engineering Private Limited continues to push boundaries in <strong>engineering consultancy</strong>, making us a preferred partner for industries looking for growth, resilience, and quality solutions in Pakistan.</p>"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Why MH Engineering Private Limited Stands Out Among Engineering Firms in Pakistan"
+  },
+  {
+   "type": "html",
+   "html": "<p>When businesses search for the<strong> top engineering companies in Pakistan</strong>, MH Engineering Private Limited is consistently recognized for its innovation, reliability, and client-focused approach. More than just an engineering consultancy, we act as a strategic partner, delivering solutions that drive long-term growth and efficiency. With our strong foundation and diverse expertise, we continue to set benchmarks in the engineering sector.</p>"
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Recognized as one of the leading engineering services companies in Pakistan, trusted by industries nationwide."
+    },
+    {
+     "text": "Deliver a broad range of services, including engineering design, calibration, inspection, logistics, marketing, and supply solutions."
+    },
+    {
+     "text": "Provide end-to-end services under one roof, saving clients valuable time and reducing project costs."
+    },
+    {
+     "text": "Operate with a culture of integrity, transparency, and client satisfaction, with trust and accountability."
+    },
+    {
+     "text": "Combine state-of-the-art technology with hands-on industry experience to match international standards."
+    },
+    {
+     "text": "Based in Karachi, offering specialized engineering solutions locally while extending services across Pakistan."
+    },
+    {
+     "text": "Manage both complex industrial projects and routine consultancy with equal commitment."
+    },
+    {
+     "text": "Stand out from other engineering firms in Pakistan through our dedication to innovation, efficiency, and sustainability."
+    }
+   ]
+  },
+  {
+   "type": "html",
+   "html": "<p>MH Engineering Private Limited continues to lead as a trusted partner, bringing engineering excellence and comprehensive solutions to every project.</p>"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "We Have Done The Works"
+  },
+  {
+   "type": "button",
+   "text": "More Projects",
+   "href": "/our-projects/"
+  },
+  {
+   "type": "slides",
+   "slides": [
+    {
+     "title": "Coastal Belt Transportation",
+     "text": "The coastal belt from Karachi to Jiwani in Pakistan is a stunning mix of rugged terrain and breathtaking beauty. But it's not an easy path to tread.",
+     "href": "/coastal-belt-transportation/"
+    },
+    {
+     "title": "Bricks",
+     "text": "In February 2022, we got a big job: moving 50 lakh red Kiln bricks from Sukkur, Quetta, and Rawalpindi to a warehouse in Karachi in just 6 months.",
+     "href": "/bricks/"
+    },
+    {
+     "title": "Minerals",
+     "text": "We stand out proudly among the select few in Pakistan who possess the prowess to navigate the challenging landscape of cellular communication equipment transportation.",
+     "href": "/minerals/"
+    },
+    {
+     "title": "Transportation at hieght",
+     "text": "MH Services took on a special task: upgrading electronic & electric systems at Ormara, Quetta, & Lahore airports, making them better & more efficient.",
+     "href": "/transportation-at-hieght/"
+    },
+    {
+     "title": "Afeef Packages Calibration",
+     "text": "MH Group successfully completed the calibration of Mechanical Testing Equipment (MTE) at Afeef Packages, ensuring their machinery operates with optimal precision and reliability.",
+     "href": "/transportation-at-hieght/"
+    },
+    {
+     "title": "Weighbridge Calibration",
+     "text": "MH Group successfully conducted the calibration of a 100-ton weighbridge at Fauji Cement’s facility in Jhang Bhatta, ensuring the highest levels of accuracy and reliability for their weighing operations.",
+     "href": "/weighbridge-calibration/"
+    },
+    {
+     "title": "Forklift Operator Training",
+     "text": "MH Group successfully delivered a comprehensive Forklift Operator Training Course at Pak Suzuki, equipping participants with the skills and knowledge required for safe and efficient forklift operation.",
+     "href": "/forklift-operator-training-pak-suzuki/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Industries We Work In"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/07/home02-separator01.jpg",
+   "alt": ""
+  },
+  {
+   "type": "html",
+   "html": "<p>The efficient calibration of today’s sophisticated measuring equipment is an essential function in any industry.</p>"
+  },
+  {
+   "type": "industries",
+   "items": [
+    "Power Generating Companies",
+    "Cement Industry",
+    "Steel industry",
+    "Textile & Garments industry",
+    "Pharma Industry"
+   ]
+  },
+  {
+   "type": "industries",
+   "items": [
+    "Food industry",
+    "Manufacturer Industry",
+    "Technology",
+    "Retail Trade",
+    "Communication"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Calibration Services"
+  },
+  {
+   "type": "html",
+   "html": "<p>The potential for substantial financial losses looms when inaccurate measurements occur, be it during exploration, production, or distribution stages.</p>"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Over 20 Years of Experience",
+     "a": "<p>MHE (Pvt) Ltd. is a leading calibration service provider that offers complete and accurate solutions to your calibration needs. We have years of experience in the industry, and our team of experts is dedicated to providing you with the best possible service.</p>"
+    },
+    {
+     "q": "High Quality Professional Tools",
+     "a": "<p>Our proficiency in calibrating equipment is attributed to our diverse array of calibrated instruments and tools. This comprehensive range enables us to address a broad spectrum of requirements, ensuring precise calibration for all your equipment. Backed by years of experience in delivering calibration services across various industries, our seasoned team is well-equipped to offer tailored solutions that align perfectly with your specific needs.</p>"
+    },
+    {
+     "q": "Ad on Services",
+     "a": "<p>Beyond our exceptional calibration expertise, we provide an extensive array of additional services. We prioritize customer satisfaction, consistently going the extra mile to ensure your contentment with our offerings. Feel free to reach out today to discover more about how Precision Scientific Equipment can assist you in obtaining precise results from your calibrations.</p>"
+    }
+   ]
+  },
+  {
+   "type": "feature",
+   "title": "99.99%",
+   "text": "All calibration equipment is certified on an annual basis.",
+   "image": "/wp-content/uploads/2023/08/certified.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "From Our Blog"
+  },
+  {
+   "type": "unknown",
+   "widget": "ha-post-carousel",
+   "src": "/wp-content/uploads/2026/10/f7a5b97f-bf39-448f-a50e-0a5f77201e39-1024x372.png",
+   "text": "Daily Truck Hiring vs Truck on Monthly Rent: Which Saves Your Business More? October 29, 2026 Annual Inspection Contract With a LEEA Full Member: What You Get From MH Engineering October 28, 2026 Inspection Service Charges in Pakistan: What Actually Drives the Cost of a Site Visit September 30, 2026 18-Foot Box Truck Rental vs. 20-Foot Container: Which Is More Cost-Effective? September 30, 2026 The Right Truck for Every FMCG Delivery: Complete Transportation Solutions in Pakistan September 9, 20"
+  },
+  {
+   "type": "button",
+   "text": "More Blogs",
+   "href": "/blog/"
+  },
+  {
+   "type": "unknown",
+   "widget": "google_maps"
+  }
+ ]
+}

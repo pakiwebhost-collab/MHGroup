@@ -1,0 +1,243 @@
+{
+ "id": 2390,
+ "slug": "about-us",
+ "route": "/about-us/",
+ "title": "About Us",
+ "modified": "2026-02-01T15:53:27",
+ "seo": {
+  "title": "About Us - MHGroup",
+  "description": "",
+  "canonical": "https://mhgroup.com.pk/about-us/",
+  "robots": "index, follow",
+  "ogTitle": "About Us",
+  "ogDescription": "About Us MH Group: Pioneering Excellence and Cultivating Trust At MH Group, we are more than a business conglomerate; we are a family of professionals, innovators, and forward-thinkers united by a common goal: to make a significant, positive impact on both the local and global stage. Through our core businesses in engineering, calibration, inspection, supplies, […]",
+  "ogImage": "/wp-content/uploads/2023/07/home02-separator01.jpg",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-02-01T15:53:27+00:00"
+ },
+ "banner": "/wp-content/uploads/2023/12/new-1.png",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "About Us"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "MH Group: Pioneering Excellence and  Cultivating Trust"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/07/home02-separator01.jpg",
+   "alt": ""
+  },
+  {
+   "type": "html",
+   "html": "<p>At MH Group, we are more than a business conglomerate; we are a family of professionals, innovators, and forward-thinkers united by a common goal: to make a significant, positive impact on both the local and global stage. Through our core businesses in engineering, calibration, inspection, supplies, transportation, and marketing</p>"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Where It All Started"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Honoring Our Pioneers: Late Mr. Muhammad Hussain And Late Mr. Syed Mubbashir Hussain Naqvi"
+  },
+  {
+   "type": "html",
+   "html": "<p>The story of <b>MH Group</b> began with the vision and determination of our pioneers, the late Mr. Muhammad Hussain and late Mr. Syed Mubbashir Hussain Naqvi.<br>These exceptional leaders laid the foundation for what MH Group is today—a dynamic and innovative enterprise that continues to make a significant impact on various industries.</p><p>Their dedication and expertise established the values of integrity, quality, and customer-centricity that remain at the heart of our operations. Their commitment to excellence set the standard for all future generations of MH Group, guiding us to continuously strive for success and innovation.</p><p>Through their leadership and foresight, MH Group embarked on a journey that has led to growth and prosperity for our clients, partners, and communities.<br>We honor their legacy by upholding the principles they instilled in our company and by continuing to drive progress and sustainable development in all our endeavors.</p><p>As we look to the future, we remain inspired by the contributions of <b>Mr. Muhammad Hussain</b> and <b>Mr. Syed Mubbashir Hussain Naqvi</b>.<br>Their legacy lives on in our dedication to excellence, innovation, and the pursuit of new opportunities for mutual success.&nbsp;</p>"
+  },
+  {
+   "type": "feature",
+   "title": "Late Mr. Syed Mubbashir Hussain Naqvi",
+   "text": "",
+   "image": "/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2024-11-22-at-10.57.28-AM-qxj0xrg5esayeovd02xnhbczu4oa54in5lqw6rh15c.jpeg"
+  },
+  {
+   "type": "feature",
+   "title": "Late Mr. Muhammad Hussain",
+   "text": "",
+   "image": "/wp-content/uploads/2025/09/09b2f67c-d918-4fc3-bbef-5ced5f955d17-1.jpg"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Our Identity: Synergy of Expertise and Ethics"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2024/04/Group-2.png",
+   "alt": ""
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2024/04/Group-1.png",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Our Identity: Synergy of Expertise and Ethics"
+  },
+  {
+   "type": "html",
+   "html": "<p>Our mission is crystal clear: to empower your business with cutting-edge solutions that drive growth and efficiency. We envision a future where our collaborative efforts lead to unprecedented achievements, not just for our clients but for the communities we serve. Our values are the cornerstone of this vision, emphasizing integrity, innovation, and impact.</p><p><b>Expertise</b>: Our team boasts extensive experience across various disciplines, delivering superior services grounded in industry best practices.<br><b>Integrity</b>: We conduct business with unwavering honesty and transparency, building trust that goes beyond the transaction.<br><strong>Efficiency</strong>: We optimize processes and leverage technology to ensure your projects are completed on time and within budget.<br><strong>Sustainability</strong>: We prioritize responsible practices throughout our operations, minimizing environmental impact.</p>"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Why Choose MH Group?"
+  },
+  {
+   "type": "feature",
+   "title": "One-Stop Shop",
+   "text": "We offer a comprehensive range of services under one roof, simplifying your project management and streamlining operations."
+  },
+  {
+   "type": "feature",
+   "title": "Quality Focus",
+   "text": "We adhere to the highest quality standards in every aspect of our work, ensuring consistent, reliable results."
+  },
+  {
+   "type": "feature",
+   "title": "Centric Approach",
+   "text": "We prioritize understanding your unique needs and tailoring solutions to achieve your specific goals."
+  },
+  {
+   "type": "feature",
+   "title": "Nationwide Reach",
+   "text": "Our extensive network allows us to serve clients across Pakistan, seamlessly managing projects of all sizes"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Our Services"
+  },
+  {
+   "type": "html",
+   "html": "<p>What sets us apart is our unwavering focus on innovation, underpinned by deep industry insights and a forward-thinking approach. Our services are not merely transactions but transformative experiences designed to elevate your business in the competitive global landscape.</p>"
+  },
+  {
+   "type": "button",
+   "text": "More Service",
+   "href": "/calibration/"
+  },
+  {
+   "type": "feature",
+   "title": "Lifting Equipment & Accessories",
+   "text": "Our technicians inspect and certify your Lifting Equipment and Accessories according to The Lifting Equipment…",
+   "href": "/lifting-equipment-accessories-inspection/"
+  },
+  {
+   "type": "feature",
+   "title": "Project Logistics",
+   "text": "At MHL, we are committed to offering customers a quality experience throughout our association with them...",
+   "href": "/project-logistics/"
+  },
+  {
+   "type": "feature",
+   "title": "Event Management",
+   "text": "MHM offers strategic objective oriented planning, innovative development and design, and execution of events…",
+   "href": "/event-management/"
+  },
+  {
+   "type": "feature",
+   "title": "Pressure Calibration",
+   "text": "The efficient calibration of today’s sophisticated measuring equipment is an essential function in any industry…",
+   "href": "/"
+  },
+  {
+   "type": "feature",
+   "title": "Door-to-Door Transit Logistics",
+   "text": "Being EXW, DDU & DDP Shipment specialists, we are with you right from picking up cargo…",
+   "href": "/door-to-door-logistics/"
+  },
+  {
+   "type": "feature",
+   "title": "Marketing Services",
+   "text": "MH Marketing Services is a global provider of integrated consumer insights, targeting, data quality…",
+   "href": "/"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "MH Group Vision"
+  },
+  {
+   "type": "feature",
+   "variant": "flip",
+   "title": "Leadership",
+   "subtitle": "A Beacon of Excellence",
+   "text": "Our leadership team embodies our ethos of excellence and innovation. Comprised of seasoned professionals from diverse backgrounds, our executives steer MH Group with visionary leadership and a steadfast commitment to our clients and their aspirations."
+  },
+  {
+   "type": "feature",
+   "variant": "flip",
+   "title": "Why Partner with US",
+   "subtitle": "A Legacy of Trust and Transformation",
+   "text": "Choosing MH Group means selecting a partner committed to your success. Our approach is both personal and professional, grounded in a profound understanding of the industries we navigate. We are your allies in every sense, dedicated to delivering outcomes that not only meet but exceed expectations."
+  },
+  {
+   "type": "feature",
+   "variant": "flip",
+   "title": "Join Us",
+   "subtitle": "Embark on a Journey of Collective Achievement",
+   "text": "We extend an invitation to you, our prospective partners and clients, to join us on this journey of transformation and success. Together, we can explore new avenues of growth, tackle challenges with innovative solutions, and create a legacy of positive impact and sustainable success."
+  },
+  {
+   "type": "feature",
+   "variant": "flip",
+   "title": "MH Group",
+   "subtitle": "Where Your Vision and Our Expertise Converge!",
+   "text": "Thank you for considering MH Group as your partner in progress. Together, let's set new benchmarks for excellence and innovation, forging a future marked by growth, sustainability, and shared success. Welcome to the MH Group family, where every connection is a step towards a brighter future."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "More than 19 Years of Working Experience"
+  },
+  {
+   "type": "counter",
+   "value": "180",
+   "suffix": "+",
+   "title": "Projects Completed"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/07/bizcorp-home01-box02-shape-img.jpg",
+   "alt": ""
+  },
+  {
+   "type": "counter",
+   "value": "30",
+   "suffix": "+",
+   "title": "Workers Employed"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/07/bizcorp-home01-box02-shape-img.jpg",
+   "alt": ""
+  },
+  {
+   "type": "counter",
+   "value": "4",
+   "suffix": "",
+   "title": "Awards Winning"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/07/bizcorp-home01-box02-shape-img.jpg",
+   "alt": ""
+  },
+  {
+   "type": "counter",
+   "value": "175",
+   "suffix": "+",
+   "title": "Satisfied Customers"
+  }
+ ]
+}

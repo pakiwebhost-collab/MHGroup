@@ -1,0 +1,81 @@
+{
+ "id": 3437,
+ "slug": "services",
+ "route": "/services/",
+ "title": "Services",
+ "modified": "2026-02-01T20:09:42",
+ "seo": {
+  "title": "Services - MHGroup",
+  "description": "",
+  "canonical": "https://mhgroup.com.pk/services/",
+  "robots": "index, follow",
+  "ogTitle": "Services",
+  "ogDescription": "Our Servies Our Services Providing services for last 19 years with the guiding principles of commitment, care and vision with a genuine concern for the community. MH Engineering Want to Know More MH Logistics Want to Know More MH Marketing Want to Know More",
+  "ogImage": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.30.00-PM.jpeg",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-02-01T20:09:42+00:00"
+ },
+ "banner": "/wp-content/uploads/2023/07/banner03-1.jpg",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "Our Servies"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Our Services"
+  },
+  {
+   "type": "html",
+   "html": "<p>Providing services for last 19 years with the guiding principles of commitment, care and vision with a genuine concern for the community.</p>"
+  },
+  {
+   "type": "heading",
+   "level": 6,
+   "text": "MH Engineering"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/08/1.webp",
+   "alt": ""
+  },
+  {
+   "type": "button",
+   "text": "Want to  Know More",
+   "href": "/calibration/"
+  },
+  {
+   "type": "heading",
+   "level": 6,
+   "text": "MH Logistics"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/08/2.webp",
+   "alt": ""
+  },
+  {
+   "type": "button",
+   "text": "Want to  Know More",
+   "href": "/mh-logistics/"
+  },
+  {
+   "type": "heading",
+   "level": 6,
+   "text": "MH Marketing"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/08/3.webp",
+   "alt": ""
+  },
+  {
+   "type": "button",
+   "text": "Want to  Know More",
+   "href": "/mh-marketing/"
+  }
+ ]
+}

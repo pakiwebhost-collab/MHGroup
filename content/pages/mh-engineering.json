@@ -1,0 +1,69 @@
+{
+ "id": 3449,
+ "slug": "mh-engineering",
+ "route": "/mh-engineering/",
+ "title": "MH Engineering",
+ "modified": "2026-11-16T18:03:18",
+ "seo": {
+  "title": "MH Engineering - MHGroup",
+  "description": "",
+  "canonical": "https://mhgroup.com.pk/mh-engineering/",
+  "robots": "index, follow",
+  "ogTitle": "MH Engineering",
+  "ogDescription": "MH Engineering Pvt Ltd. MH Engineering Services Providing services for last 19 years with the guiding principles of commitment, care and vision with a genuine concern for the community. Calibration Services Calibration Services Calibration is the process of comparing a reading on one piece of equipment or system, with another piece of equipment that has […]",
+  "ogImage": "/wp-content/uploads/2023/07/home02-separator01.jpg",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-11-16T18:03:18+00:00"
+ },
+ "banner": "/wp-content/uploads/2023/07/banner03-1.jpg",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "MH Engineering Pvt Ltd."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "MH Engineering Services"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/07/home02-separator01.jpg",
+   "alt": ""
+  },
+  {
+   "type": "html",
+   "html": "<p>Providing services for last 19 years with the guiding principles of commitment, care and vision with a genuine concern for the community.</p>"
+  },
+  {
+   "type": "feature",
+   "variant": "flip",
+   "title": "Calibration Services",
+   "subtitle": "",
+   "text": "Calibration is the process of comparing a reading on one piece of equipment or system, with another piece of equipment that has been calibrated and referenced to a known set of parameters."
+  },
+  {
+   "type": "feature",
+   "variant": "flip",
+   "title": "Inspection Services",
+   "subtitle": "",
+   "text": "MH Engineering is a Pakistan owned and operated company that provides specialized NDT, Lifting Gear Inspection, drill pipe inspection.."
+  },
+  {
+   "type": "feature",
+   "variant": "flip",
+   "title": "Training Services",
+   "subtitle": "",
+   "text": "Training Courses: Crane Operator Course, Fork Lift Operator Course, Rigging/Rigger Course, HSE Awareness Course, Defensive Driving Course, Working At Height Course, DROPS Awareness Course."
+  },
+  {
+   "type": "feature",
+   "variant": "flip",
+   "title": "Maintenance Services",
+   "subtitle": "",
+   "text": "Our engineering can assess and fix any electrical issue you may have. Contact the trusted professionals from MHE to troubleshoot your electrical equipment issues."
+  }
+ ]
+}

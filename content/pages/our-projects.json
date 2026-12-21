@@ -1,0 +1,81 @@
+{
+ "id": 1108,
+ "slug": "our-projects",
+ "route": "/our-projects/",
+ "title": "Our Projects",
+ "modified": "2026-02-01T20:07:43",
+ "seo": {
+  "title": "Our Completed Projects in Pakistan | MH Logistics & Services",
+  "description": "MH Logistics completed logistics and industrial projects across Pakistan, covering coastal belt transport, minerals handling, calibration and workforce training.",
+  "canonical": "https://mhgroup.com.pk/our-projects/",
+  "robots": "index, follow",
+  "ogTitle": "Our Projects",
+  "ogDescription": "MH Logistics completed logistics and industrial projects across Pakistan, covering coastal belt transport, minerals handling, calibration and workforce training.",
+  "ogImage": "/wp-content/uploads/2023/07/home02-separator01.jpg",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-02-01T20:07:43+00:00"
+ },
+ "banner": "/wp-content/uploads/2023/07/banner03-1.jpg",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "Our Projects"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "We Believe We Will Be Successful If Our Clients Are Successful"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/07/home02-separator01.jpg",
+   "alt": ""
+  },
+  {
+   "type": "html",
+   "html": "<p>The adage “we believe we will be successful if our clients are successful” encapsulates a philosophy that emphasizes mutual growth and collaborative triumphs. This perspective is critical as it fosters long-term relationships and creates a shared vision that guides both parties toward their objectives.</p>"
+  },
+  {
+   "type": "slides",
+   "slides": [
+    {
+     "title": "Coastal Belt Transportation",
+     "text": "The coastal belt from Karachi to Jiwani in Pakistan is a stunning mix of rugged terrain and breathtaking beauty. But it's not an easy path to tread.",
+     "href": "/coastal-belt-transportation/"
+    },
+    {
+     "title": "Bricks",
+     "text": "In February 2022, we got a big job: moving 50 lakh red Kiln bricks from Sukkur, Quetta, and Rawalpindi to a warehouse in Karachi in just 6 months.",
+     "href": "/bricks/"
+    },
+    {
+     "title": "Minerals",
+     "text": "We stand out proudly among the select few in Pakistan who possess the prowess to navigate the challenging landscape of cellular communication equipment transportation.",
+     "href": "/minerals/"
+    },
+    {
+     "title": "Transportation at hieght",
+     "text": "MH Services took on a special task: upgrading electronic & electric systems at Ormara, Quetta, & Lahore airports, making them better & more efficient.",
+     "href": "/transportation-at-hieght/"
+    },
+    {
+     "title": "Afeef Packages Calibration",
+     "text": "MH Group successfully completed the calibration of Mechanical Testing Equipment (MTE) at Afeef Packages, ensuring their machinery operates with optimal precision and reliability.",
+     "href": "/transportation-at-hieght/"
+    },
+    {
+     "title": "Weighbridge Calibration",
+     "text": "MH Group successfully conducted the calibration of a 100-ton weighbridge at Fauji Cement’s facility in Jhang Bhatta, ensuring the highest levels of accuracy and reliability for their weighing operations.",
+     "href": "/weighbridge-calibration/"
+    },
+    {
+     "title": "Forklift Operator Training",
+     "text": "MH Group successfully delivered a comprehensive Forklift Operator Training Course at Pak Suzuki, equipping participants with the skills and knowledge required for safe and efficient forklift operation.",
+     "href": "/forklift-operator-training-pak-suzuki/"
+    }
+   ]
+  }
+ ]
+}

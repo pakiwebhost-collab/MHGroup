@@ -1,0 +1,33 @@
+{
+ "id": 4638,
+ "slug": "blog",
+ "route": "/blog/",
+ "title": "Blog",
+ "modified": "2026-09-14T12:23:49",
+ "seo": {
+  "title": "Blog - MHGroup",
+  "description": "",
+  "canonical": "https://mhgroup.com.pk/blog/",
+  "robots": "index, follow",
+  "ogTitle": "Blog",
+  "ogDescription": "Our Blogs The Right Truck for Every FMCG Delivery: Complete Transportation Solutions in Pakistan The Right Truck for Every FMCG Delivery: Complete Transportation Solutions in Pakistan FMCG distribution in Pakistan rarely calls for a… September 9, 2026 Blog | Logistics Learn more From First Calibration to Final Sign-Off: How MH Engineering Supports a Project… From […]",
+  "ogImage": "/wp-content/uploads/2024/11/WhatsApp-Image-2023-10-16-at-1.49.44-PM.webp",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-09-14T12:23:49+00:00"
+ },
+ "banner": "/wp-content/uploads/2023/07/banner03-1.jpg",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "Our Blogs"
+  },
+  {
+   "type": "unknown",
+   "widget": "elementskit-blog-posts",
+   "src": "/wp-content/uploads/2026/10/f7a5b97f-bf39-448f-a50e-0a5f77201e39.png",
+   "text": "Daily Truck Hiring vs Truck on Monthly Rent: Which Saves Your Business… Daily Truck Hiring vs Truck on Monthly Rent: Which Saves Your Business More? If your business needs a truck on… October 29, 2026 Blog | Logistics Learn more Annual Inspection Contract With a LEEA Full Member: What You Get From… Annual Inspection Contract With a LEEA Full Member | What You Get From MH Engineering An annual inspection contract turns… October 28, 2026 Blog | Inspection Learn more Inspection Service Charges in P"
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "id": 2011,
+ "slug": "gallery",
+ "route": "/gallery/",
+ "title": "Gallery",
+ "modified": "2026-02-01T19:25:21",
+ "seo": {
+  "title": "Gallery - MHGroup",
+  "description": "",
+  "canonical": "https://mhgroup.com.pk/gallery/",
+  "robots": "index, follow",
+  "ogTitle": "Gallery",
+  "ogDescription": "All International Steel LPT Level 2 Training ISO 9001 Internal Training Nestle Equipment Calibration Offshore Lifting Gear Inspection PRV Testing Jamshoro Coal Plant Tapal Energy Weighbridge Calibration Annual Dinner 2022 Dinner Engineers Day Out Beach Day Mango Vs Burger Thar Coal Weighbridge Calibration",
+  "ogImage": "/wp-content/uploads/2024/11/image-42.jpg",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-02-01T19:25:21+00:00"
+ },
+ "banner": "/wp-content/uploads/2023/12/new-1.png",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "Gallery"
+  },
+  {
+   "type": "gallery",
+   "variant": "filter",
+   "categories": [
+    "International Steel LPT Level 2 Training",
+    "ISO 9001 Internal Training",
+    "Nestle Equipment Calibration",
+    "Offshore Lifting Gear Inspection",
+    "PRV Testing Jamshoro Coal Plant",
+    "Tapal Energy Weighbridge Calibration",
+    "Annual Dinner 2022",
+    "Dinner",
+    "Engineers Day Out Beach Day",
+    "Mango Vs Burger",
+    "Thar Coal Weighbridge Calibration"
+   ],
+   "images": [
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.39-PM.jpeg",
+     "alt": "",
+     "category": "International Steel LPT Level 2 Training"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.37-PM.jpeg",
+     "alt": "",
+     "category": "International Steel LPT Level 2 Training"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.38-PM.jpeg",
+     "alt": "",
+     "category": "International Steel LPT Level 2 Training"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.47.33-PM.jpeg",
+     "alt": "",
+     "category": "ISO 9001 Internal Training"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.47.32-PM.jpeg",
+     "alt": "",
+     "category": "ISO 9001 Internal Training"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.47.33-PM-1.jpeg",
+     "alt": "",
+     "category": "ISO 9001 Internal Training"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.46.34-PM.jpeg",
+     "alt": "",
+     "category": "Nestle Equipment Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.46.35-PM.jpeg",
+     "alt": "",
+     "category": "Nestle Equipment Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.54-PM.jpeg",
+     "alt": "",
+     "category": "Offshore Lifting Gear Inspection"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.47.57-PM.jpeg",
+     "alt": "",
+     "category": "Offshore Lifting Gear Inspection"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.47.58-PM-1.jpeg",
+     "alt": "",
+     "category": "Offshore Lifting Gear Inspection"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.47.58-PM.jpeg",
+     "alt": "",
+     "category": "Offshore Lifting Gear Inspection"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.42-PM.jpeg",
+     "alt": "",
+     "category": "Offshore Lifting Gear Inspection"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.46-PM.jpeg",
+     "alt": "",
+     "category": "Offshore Lifting Gear Inspection"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.49-PM.jpeg",
+     "alt": "",
+     "category": "Offshore Lifting Gear Inspection"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.51-PM.jpeg",
+     "alt": "",
+     "category": "Offshore Lifting Gear Inspection"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.52-PM.jpeg",
+     "alt": "",
+     "category": "Offshore Lifting Gear Inspection"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.46.15-PM-1.jpeg",
+     "alt": "",
+     "category": "PRV Testing Jamshoro Coal Plant"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.46.15-PM.jpeg",
+     "alt": "",
+     "category": "PRV Testing Jamshoro Coal Plant"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.46.14-PM.jpeg",
+     "alt": "",
+     "category": "PRV Testing Jamshoro Coal Plant"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.28-PM.jpeg",
+     "alt": "",
+     "category": "Tapal Energy Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.18-PM.jpeg",
+     "alt": "",
+     "category": "Tapal Energy Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.19-PM.jpeg",
+     "alt": "",
+     "category": "Tapal Energy Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.21-PM.jpeg",
+     "alt": "",
+     "category": "Tapal Energy Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.23-PM-1.jpeg",
+     "alt": "",
+     "category": "Tapal Energy Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.23-PM.jpeg",
+     "alt": "",
+     "category": "Tapal Energy Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.26-PM.jpeg",
+     "alt": "",
+     "category": "Tapal Energy Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.27-PM-1.jpeg",
+     "alt": "",
+     "category": "Tapal Energy Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.50.27-PM.jpeg",
+     "alt": "",
+     "category": "Tapal Energy Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2025/09/Tapal-Energy-Pvt-Ltd-Calibration-1-800.jpg",
+     "alt": "",
+     "category": "Tapal Energy Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2025/09/Tapal-Energy-Pvt-Ltd-Calibration-2-800.jpg",
+     "alt": "",
+     "category": "Tapal Energy Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2025/09/Tapal-Energy-Pvt-Ltd-Calibration-3-800.jpg",
+     "alt": "",
+     "category": "Tapal Energy Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0018.jpg",
+     "alt": "",
+     "category": "Annual Dinner 2022"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0019.jpg",
+     "alt": "",
+     "category": "Annual Dinner 2022"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0020.jpg",
+     "alt": "",
+     "category": "Annual Dinner 2022"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0011.jpg",
+     "alt": "",
+     "category": "Annual Dinner 2022"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0012.jpg",
+     "alt": "",
+     "category": "Annual Dinner 2022"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0013.jpg",
+     "alt": "",
+     "category": "Annual Dinner 2022"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0014.jpg",
+     "alt": "",
+     "category": "Annual Dinner 2022"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0015.jpg",
+     "alt": "",
+     "category": "Annual Dinner 2022"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0016.jpg",
+     "alt": "",
+     "category": "Annual Dinner 2022"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0017.jpg",
+     "alt": "",
+     "category": "Annual Dinner 2022"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/WhatsApp-Image-2024-05-16-at-15.18.35_8c1d1ce5.jpg",
+     "alt": "",
+     "category": "Dinner"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/WhatsApp-Image-2024-05-16-at-15.17.07_b98bee2f.jpg",
+     "alt": "",
+     "category": "Dinner"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/WhatsApp-Image-2024-05-16-at-15.18.34_e59e578b.jpg",
+     "alt": "",
+     "category": "Dinner"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0023.jpg",
+     "alt": "",
+     "category": "Engineers Day Out Beach Day"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0024.jpg",
+     "alt": "",
+     "category": "Engineers Day Out Beach Day"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0025.jpg",
+     "alt": "",
+     "category": "Engineers Day Out Beach Day"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0021.jpg",
+     "alt": "",
+     "category": "Engineers Day Out Beach Day"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/IMG-20240516-WA0022.jpg",
+     "alt": "",
+     "category": "Engineers Day Out Beach Day"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/WhatsApp-Image-2024-05-16-at-15.20.43_b02d2447.jpg",
+     "alt": "",
+     "category": "Mango Vs Burger"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/WhatsApp-Image-2024-05-16-at-15.20.43_06b999e6.jpg",
+     "alt": "",
+     "category": "Mango Vs Burger"
+    },
+    {
+     "src": "/wp-content/uploads/2024/05/WhatsApp-Image-2024-05-16-at-15.20.43_34849c54.jpg",
+     "alt": "",
+     "category": "Mango Vs Burger"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.47.28-PM.jpeg",
+     "alt": "",
+     "category": "Thar Coal Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.47.29-PM.jpeg",
+     "alt": "",
+     "category": "Thar Coal Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.47.27-PM-1.jpeg",
+     "alt": "",
+     "category": "Thar Coal Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2023/07/WhatsApp-Image-2023-10-16-at-1.47.27-PM.jpeg",
+     "alt": "",
+     "category": "Thar Coal Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2025/09/Engro-Tharparkar-Inspection-1-800.jpg",
+     "alt": "",
+     "category": "Thar Coal Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2025/09/Engro-Tharparkar-Inspection-2-800.jpg",
+     "alt": "",
+     "category": "Thar Coal Weighbridge Calibration"
+    },
+    {
+     "src": "/wp-content/uploads/2025/09/Engro-Tharparkar-Inspection-3-800.jpg",
+     "alt": "",
+     "category": "Thar Coal Weighbridge Calibration"
+    }
+   ]
+  }
+ ]
+}

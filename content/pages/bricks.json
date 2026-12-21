@@ -1,0 +1,106 @@
+{
+ "id": 1182,
+ "slug": "bricks",
+ "route": "/bricks/",
+ "title": "Bricks",
+ "modified": "2026-02-01T16:16:34",
+ "seo": {
+  "title": "Bricks Transportation Services Across Pakistan | MH Logistics",
+  "description": "MH Logistics provides safe and reliable bricks transportation across Pakistan with timely delivery and expert logistics handling.",
+  "canonical": "https://mhgroup.com.pk/bricks/",
+  "robots": "index, follow",
+  "ogTitle": "Bricks",
+  "ogDescription": "MH Logistics provides safe and reliable bricks transportation across Pakistan with timely delivery and expert logistics handling.",
+  "ogImage": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.30.00-PM.jpeg",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-02-01T16:16:34+00:00"
+ },
+ "banner": "/wp-content/uploads/2025/09/WhatsApp-Image-2024-02-27-at-4.29.58-PM.jpeg",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "BRICKS"
+  },
+  {
+   "type": "html",
+   "html": "<p>In February 2022, we got a big job: moving 50 lakh red Kiln bricks from Sukkur, Quetta, and Rawalpindi to a warehouse in Karachi in just 6 months.</p><p>This task wasn’t easy. The most we could load in one truck was 22,000 bricks. And there were more challenges: bad weather, bumpy roads, tough terrain, and safety worries.</p><p>But guess what? We did it! We didn’t give up. Our team worked really hard and found solutions. Despite all the difficulties, we finished the job on time. All 50 lakh bricks made it safely to the warehouse in Karachi.</p><p>This success story shows how determined we are at MH Services. We turned problems into solutions and faced everything that came our way. Moving those bricks wasn’t just a job – it was a symbol of our spirit at MH Services. We tackle challenges, change them into chances, and reach success.</p>"
+  },
+  {
+   "type": "gallery",
+   "variant": "filter",
+   "categories": [],
+   "images": [
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.29.57-PM-1.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.29.57-PM-2.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.29.57-PM.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.29.58-PM-1.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.29.58-PM-2.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.29.58-PM.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.29.59-PM-1.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.29.59-PM-2.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.29.59-PM-3.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.29.59-PM.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.30.00-PM-1.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.30.00-PM-2.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.42.17-PM.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-5.35.15-PM.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.29.55-PM-1.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.29.55-PM.jpeg",
+     "alt": ""
+    },
+    {
+     "src": "/wp-content/uploads/2024/11/WhatsApp-Image-2024-02-27-at-4.29.56-PM.jpeg",
+     "alt": ""
+    }
+   ]
+  }
+ ]
+}

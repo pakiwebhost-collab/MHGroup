@@ -1,0 +1,644 @@
+{
+ "pages": [
+  {
+   "slug": "bentonite-powder",
+   "route": "/bentonite-powder/",
+   "title": "Bentonite Powder"
+  },
+  {
+   "slug": "china-clay-powder",
+   "route": "/china-clay-powder/",
+   "title": "China Clay Powder"
+  },
+  {
+   "slug": "soda-feldspar",
+   "route": "/soda-feldspar/",
+   "title": "Soda Feldspar"
+  },
+  {
+   "slug": "ball-clay",
+   "route": "/ball-clay/",
+   "title": "Ball Clay"
+  },
+  {
+   "slug": "silica-sand",
+   "route": "/silica-sand/",
+   "title": "Silica Sand"
+  },
+  {
+   "slug": "forklifter-rental-service",
+   "route": "/forklifter-rental-service/",
+   "title": "Fork Lifter Rental Service"
+  },
+  {
+   "slug": "crane-rental-services",
+   "route": "/crane-rental-services/",
+   "title": "Crane Rental Services"
+  },
+  {
+   "slug": "bulletproof-vehicle-rental-service",
+   "route": "/bulletproof-vehicle-rental-service/",
+   "title": "Bulletproof Vehicle Rental Service"
+  },
+  {
+   "slug": "4x4-pickups-truck-rental-service",
+   "route": "/4x4-pickups-truck-rental-service/",
+   "title": "4×4 Pickups Truck Rental Service"
+  },
+  {
+   "slug": "shehzore-truck-rental-service",
+   "route": "/shehzore-truck-rental-service/",
+   "title": "Shehzore Truck Rental Service"
+  },
+  {
+   "slug": "mazda-truck-rental-service",
+   "route": "/mazda-truck-rental-service/",
+   "title": "Mazda Truck Rental Service"
+  },
+  {
+   "slug": "40ft-flatbed-trailer-rental-service",
+   "route": "/40ft-flatbed-trailer-rental-service/",
+   "title": "40ft Flatbed Trailer Rental Service"
+  },
+  {
+   "slug": "20ft-container-rental-service",
+   "route": "/20ft-container-rental-service/",
+   "title": "20ft Container Rental Service"
+  },
+  {
+   "slug": "17ft-container-rental-service",
+   "route": "/17ft-container-rental-service/",
+   "title": "17ft Container Rental Service"
+  },
+  {
+   "slug": "transportation",
+   "route": "/transportation/",
+   "title": "Transportation"
+  },
+  {
+   "slug": "home",
+   "route": "/",
+   "title": "Home"
+  },
+  {
+   "slug": "elevator-inspection",
+   "route": "/elevator-inspection/",
+   "title": "Elevator Inspection"
+  },
+  {
+   "slug": "home-shifting",
+   "route": "/home-shifting/",
+   "title": "Home Shifting"
+  },
+  {
+   "slug": "elevator-installation",
+   "route": "/elevator-installation/",
+   "title": "Elevator Installation"
+  },
+  {
+   "slug": "elevators-cranes-maintenance",
+   "route": "/elevators-cranes-maintenance/",
+   "title": "Elevators & Cranes Maintenance"
+  },
+  {
+   "slug": "electrical-calibration",
+   "route": "/electrical-calibration/",
+   "title": "Electrical Calibration"
+  },
+  {
+   "slug": "electrical-electronic-equipment",
+   "route": "/electrical-electronic-equipment/",
+   "title": "Electrical & Electronic Equipment"
+  },
+  {
+   "slug": "earth-moving-machinery-inspection",
+   "route": "/earth-moving-machinery-inspection/",
+   "title": "Earth Moving Machinery Inspection"
+  },
+  {
+   "slug": "fork-lifter-mobile-crane-inspection",
+   "route": "/fork-lifter-mobile-crane-inspection/",
+   "title": "Fork lifter & Mobile Crane Inspection"
+  },
+  {
+   "slug": "blog",
+   "route": "/blog/",
+   "title": "Blog"
+  },
+  {
+   "slug": "phase-array-inspection",
+   "route": "/phase-array-inspection/",
+   "title": "Phase-Array Inspection"
+  },
+  {
+   "slug": "forklift-operator-training-pak-suzuki",
+   "route": "/forklift-operator-training-pak-suzuki/",
+   "title": "Forklift Operator Training – Pak Suzuki"
+  },
+  {
+   "slug": "weighbridge-calibration",
+   "route": "/weighbridge-calibration/",
+   "title": "Weighbridge Calibration"
+  },
+  {
+   "slug": "afeef-packages-equipment-calibration",
+   "route": "/afeef-packages-equipment-calibration/",
+   "title": "Afeef Packages Equipment Calibration"
+  },
+  {
+   "slug": "training-services",
+   "route": "/training-services/",
+   "title": "Training Services"
+  },
+  {
+   "slug": "maintenance-services",
+   "route": "/maintenance-services/",
+   "title": "Maintenance Services"
+  },
+  {
+   "slug": "mh-engineering",
+   "route": "/mh-engineering/",
+   "title": "MH Engineering"
+  },
+  {
+   "slug": "services",
+   "route": "/services/",
+   "title": "Services"
+  },
+  {
+   "slug": "mh-consultant-minerals-pioneering-resource-excellence",
+   "route": "/mh-consultant-minerals-pioneering-resource-excellence/",
+   "title": "MH Consultant Minerals: Pioneering Resource Excellence!"
+  },
+  {
+   "slug": "about-us",
+   "route": "/about-us/",
+   "title": "About Us"
+  },
+  {
+   "slug": "gallery",
+   "route": "/gallery/",
+   "title": "Gallery"
+  },
+  {
+   "slug": "contact-us",
+   "route": "/contact-us/",
+   "title": "Contact Us"
+  },
+  {
+   "slug": "transportation-at-hieght",
+   "route": "/transportation-at-hieght/",
+   "title": "Transportation at hieght"
+  },
+  {
+   "slug": "minerals",
+   "route": "/minerals/",
+   "title": "Minerals"
+  },
+  {
+   "slug": "bricks",
+   "route": "/bricks/",
+   "title": "Bricks"
+  },
+  {
+   "slug": "coastal-belt-transportation",
+   "route": "/coastal-belt-transportation/",
+   "title": "Coastal Belt Transportation"
+  },
+  {
+   "slug": "our-projects",
+   "route": "/our-projects/",
+   "title": "Our Projects"
+  },
+  {
+   "slug": "market-research",
+   "route": "/market-research/",
+   "title": "MARKET RESEARCH"
+  },
+  {
+   "slug": "copywriting-documentary",
+   "route": "/copywriting-documentary/",
+   "title": "COPYWRITING & DOCUMENTARY"
+  },
+  {
+   "slug": "event-management",
+   "route": "/event-management/",
+   "title": "EVENT MANAGEMENT"
+  },
+  {
+   "slug": "mh-staffing",
+   "route": "/mh-staffing/",
+   "title": "MH Staffing"
+  },
+  {
+   "slug": "calibration",
+   "route": "/calibration/",
+   "title": "Calibration"
+  },
+  {
+   "slug": "mh-marketing-management-advantages",
+   "route": "/mh-marketing-management-advantages/",
+   "title": "MH Marketing & Management"
+  },
+  {
+   "slug": "mh-marketing",
+   "route": "/mh-marketing/",
+   "title": "Mh Marketing"
+  },
+  {
+   "slug": "rope-access",
+   "route": "/rope-access/",
+   "title": "Rope Access"
+  },
+  {
+   "slug": "drilling-rig-inspection",
+   "route": "/drilling-rig-inspection/",
+   "title": "Drilling Rig Inspection"
+  },
+  {
+   "slug": "drop-objects-survey",
+   "route": "/drop-objects-survey/",
+   "title": "Drop Objects Survey"
+  },
+  {
+   "slug": "octg-inspection",
+   "route": "/octg-inspection/",
+   "title": "OCTG Inspection"
+  },
+  {
+   "slug": "lifting-equipment-accessories-inspection",
+   "route": "/lifting-equipment-accessories-inspection/",
+   "title": "Lifting Equipment & Accessories Inspection"
+  },
+  {
+   "slug": "ndt-inspection",
+   "route": "/ndt-inspection/",
+   "title": "NDT Inspection"
+  },
+  {
+   "slug": "inspection-services",
+   "route": "/inspection-services/",
+   "title": "Inspection Services"
+  },
+  {
+   "slug": "light-calibration",
+   "route": "/light-calibration/",
+   "title": "Light Calibration"
+  },
+  {
+   "slug": "mass-calibration",
+   "route": "/mass-calibration/",
+   "title": "Mass Calibration"
+  },
+  {
+   "slug": "volume-calibration",
+   "route": "/volume-calibration/",
+   "title": "Volume Calibration"
+  },
+  {
+   "slug": "torque-calibration",
+   "route": "/torque-calibration/",
+   "title": "Torque Calibration"
+  },
+  {
+   "slug": "thickness-calibration",
+   "route": "/thickness-calibration/",
+   "title": "Thickness Calibration"
+  },
+  {
+   "slug": "distance-calibration",
+   "route": "/distance-calibration/",
+   "title": "Distance Calibration"
+  },
+  {
+   "slug": "length-calibration",
+   "route": "/length-calibration/",
+   "title": "Length Calibration"
+  },
+  {
+   "slug": "pressure-calibration",
+   "route": "/pressure-calibration/",
+   "title": "Pressure Calibration"
+  },
+  {
+   "slug": "weighing-scale-weighing-balances-calibration",
+   "route": "/weighing-scale-weighing-balances-calibration/",
+   "title": "Weighing Scale/Weighing Balances Calibration:"
+  },
+  {
+   "slug": "humidity-calibration",
+   "route": "/humidity-calibration/",
+   "title": "Humidity Calibration"
+  },
+  {
+   "slug": "temperature-calibration",
+   "route": "/temperature-calibration/",
+   "title": "Temperature Calibration"
+  },
+  {
+   "slug": "mh-marketing-services",
+   "route": "/mh-marketing-services/",
+   "title": "MH Marketing Services"
+  },
+  {
+   "slug": "warehouse-distribution",
+   "route": "/warehouse-distribution/",
+   "title": "Warehouse & Distribution"
+  },
+  {
+   "slug": "custom-clearance",
+   "route": "/custom-clearance/",
+   "title": "Custom Clearance"
+  },
+  {
+   "slug": "door-to-door-logistics",
+   "route": "/door-to-door-logistics/",
+   "title": "Door-to-Door Logistics"
+  },
+  {
+   "slug": "freight-forwarding",
+   "route": "/freight-forwarding/",
+   "title": "Freight Forwarding"
+  },
+  {
+   "slug": "land-rail-transportation",
+   "route": "/land-rail-transportation/",
+   "title": "Land & Rail Transportation"
+  },
+  {
+   "slug": "international-transit-trade",
+   "route": "/international-transit-trade/",
+   "title": "International Transit Trade"
+  },
+  {
+   "slug": "lifting-heavy-duty-equipment",
+   "route": "/lifting-heavy-duty-equipment/",
+   "title": "Lifting & Heavy-Duty Equipment"
+  },
+  {
+   "slug": "project-logistics",
+   "route": "/project-logistics/",
+   "title": "Project Logistics"
+  },
+  {
+   "slug": "mh-logistics",
+   "route": "/mh-logistics/",
+   "title": "MH Logistics"
+  }
+ ],
+ "posts": [
+  {
+   "slug": "daily-truck-hiring-vs-truck-on-monthly-rent-which-saves-your-business-more",
+   "route": "/daily-truck-hiring-vs-truck-on-monthly-rent-which-saves-your-business-more/",
+   "title": "Daily Truck Hiring vs Truck on Monthly Rent: Which Saves Your Business More?",
+   "date": "2026-10-29T14:16:01"
+  },
+  {
+   "slug": "annual-inspection-contract-pakistan",
+   "route": "/annual-inspection-contract-pakistan/",
+   "title": "Annual Inspection Contract With a LEEA Full Member: What You Get From MH Engineering",
+   "date": "2026-10-28T13:49:34"
+  },
+  {
+   "slug": "inspection-service-charges-pakistan",
+   "route": "/inspection-service-charges-pakistan/",
+   "title": "Inspection Service Charges in Pakistan: What Actually Drives the Cost of a Site Visit",
+   "date": "2026-09-30T12:34:49"
+  },
+  {
+   "slug": "18-foot-box-truck-vs-20-foot-container-cost",
+   "route": "/18-foot-box-truck-vs-20-foot-container-cost/",
+   "title": "18-Foot Box Truck Rental vs. 20-Foot Container: Which Is More Cost-Effective?",
+   "date": "2026-09-30T12:19:10"
+  },
+  {
+   "slug": "the-right-truck-for-every-fmcg-delivery-complete-transportation-solutions-in-pakistan",
+   "route": "/the-right-truck-for-every-fmcg-delivery-complete-transportation-solutions-in-pakistan/",
+   "title": "The Right Truck for Every FMCG Delivery: Complete Transportation Solutions in Pakistan",
+   "date": "2026-09-09T07:21:22"
+  },
+  {
+   "slug": "from-first-calibration-to-final-sign-off-how-mh-engineering-supports-a-project-start-to-finish",
+   "route": "/from-first-calibration-to-final-sign-off-how-mh-engineering-supports-a-project-start-to-finish/",
+   "title": "From First Calibration to Final Sign-Off: How MH Engineering Supports a Project Start to Finish",
+   "date": "2026-09-09T07:06:40"
+  },
+  {
+   "slug": "from-calibration-to-ndt-to-lifting-gear-everything-mh-engineering-inspects-under-one-roof",
+   "route": "/from-calibration-to-ndt-to-lifting-gear-everything-mh-engineering-inspects-under-one-roof/",
+   "title": "From Calibration to NDT to Lifting Gear: Everything MH Engineering Inspects Under One Roof",
+   "date": "2026-09-09T06:55:41"
+  },
+  {
+   "slug": "mh-logistics-complete-transportation-solutions-trucks-manpower-handling-services",
+   "route": "/mh-logistics-complete-transportation-solutions-trucks-manpower-handling-services/",
+   "title": "MH Logistics | Complete Transportation Solutions: Trucks, Manpower & Handling Services",
+   "date": "2026-09-09T06:46:50"
+  },
+  {
+   "slug": "mazda-20ft-truck-vs-10-wheeler-container-truck",
+   "route": "/mazda-20ft-truck-vs-10-wheeler-container-truck/",
+   "title": "Mazda 20ft Truck vs 10 Wheeler 20ft Container Truck: Why Mazda 20ft Truck Reaches Your Destination Faster",
+   "date": "2026-08-11T16:05:55"
+  },
+  {
+   "slug": "rent-certified-heavy-machinery-pakistan-crane-forklift-rental-services",
+   "route": "/rent-certified-heavy-machinery-pakistan-crane-forklift-rental-services/",
+   "title": "Rent Certified Heavy Machinery in Pakistan – Cranes, Forklifts & Earth Moving Equipment Available",
+   "date": "2026-08-11T16:03:33"
+  },
+  {
+   "slug": "ndt-inspection-services-in-pakistan-oil-and-gas-sector",
+   "route": "/ndt-inspection-services-in-pakistan-oil-and-gas-sector/",
+   "title": "The Increasing Importance of NDT in Pakistan’s Growing Oil & Gas Sector",
+   "date": "2026-08-11T16:01:04"
+  },
+  {
+   "slug": "heavy-equipment-inspection-standards-for-mining-and-quarry-operations-in-balochistan",
+   "route": "/heavy-equipment-inspection-standards-for-mining-and-quarry-operations-in-balochistan/",
+   "title": "Heavy Equipment Inspection Standards for Mining and Quarry Operations in Balochistan",
+   "date": "2026-08-11T15:57:56"
+  },
+  {
+   "slug": "balochistan-transportation-industry-challenges-and-road-ahead",
+   "route": "/balochistan-transportation-industry-challenges-and-road-ahead/",
+   "title": "Balochistan Transportation Industry: Challenges on the Ground and the Road Ahead",
+   "date": "2026-07-13T15:27:41"
+  },
+  {
+   "slug": "role-of-truck-crane-and-forklift-inspections-in-pakistan-logistics-industry",
+   "route": "/role-of-truck-crane-and-forklift-inspections-in-pakistan-logistics-industry/",
+   "title": "The Role of Truck, Crane, and Forklift Inspections in Pakistan’s Logistics Industry",
+   "date": "2026-07-13T15:19:37"
+  },
+  {
+   "slug": "daily-goods-transportation-to-gwadar-using-compact-containerized-trucks",
+   "route": "/daily-goods-transportation-to-gwadar-using-compact-containerized-trucks/",
+   "title": "Daily Goods Transportation to Gwadar Using Compact Containerized Trucks",
+   "date": "2026-06-24T12:47:43"
+  },
+  {
+   "slug": "mini-trucks-big-mission-how-mh-logistics-delivers-where-others-stop",
+   "route": "/mini-trucks-big-mission-how-mh-logistics-delivers-where-others-stop/",
+   "title": "Mini Trucks, Big Mission: How MH Logistics Delivers Where Others Stop",
+   "date": "2026-06-24T12:40:15"
+  },
+  {
+   "slug": "how-mh-engineering-ensures-international-safety-standards-in-elevator-installation",
+   "route": "/how-mh-engineering-ensures-international-safety-standards-in-elevator-installation/",
+   "title": "How MH Engineering Ensures International Safety Standards in Elevator Installation",
+   "date": "2026-06-24T12:33:53"
+  },
+  {
+   "slug": "what-makes-our-leea-certified-company-different-from-others",
+   "route": "/what-makes-our-leea-certified-company-different-from-others/",
+   "title": "What Makes Our LEEA Certified Company Different from Others",
+   "date": "2026-06-24T09:12:43"
+  },
+  {
+   "slug": "managing-large-scale-weighbridge-calibration-why-field-experience-trumps-theory",
+   "route": "/managing-large-scale-weighbridge-calibration-why-field-experience-trumps-theory/",
+   "title": "Managing Large-Scale Weighbridge Calibration: Why Field Experience Trumps Theory",
+   "date": "2026-05-14T09:11:52"
+  },
+  {
+   "slug": "the-challenges-of-supplying-fmgc-in-balochistan-castle-regions-via-mazda-17ft-and-20ft-trucks",
+   "route": "/the-challenges-of-supplying-fmgc-in-balochistan-castle-regions-via-mazda-17ft-and-20ft-trucks/",
+   "title": "The Challenges of Supplying FMCG in Balochistan’s “Castle Regions” via Mazda 17ft and 20ft Trucks",
+   "date": "2026-05-14T09:03:41"
+  },
+  {
+   "slug": "fuel-efficient-last-mile-delivery-across-pakistan-using-17ft-and-20ft-trucks",
+   "route": "/fuel-efficient-last-mile-delivery-across-pakistan-using-17ft-and-20ft-trucks/",
+   "title": "Fuel-Efficient Last Mile Delivery Across Pakistan Using 17-ft and 20-ft Trucks​",
+   "date": "2026-04-21T12:07:21"
+  },
+  {
+   "slug": "why-choose-a-lifting-equipment-engineers-association-certified-company-for-lifting-gear-inspection",
+   "route": "/why-choose-a-lifting-equipment-engineers-association-certified-company-for-lifting-gear-inspection/",
+   "title": "Why Choose a Lifting Equipment Engineers Association Certified Company for Lifting Gear Inspection",
+   "date": "2026-04-21T11:54:24"
+  },
+  {
+   "slug": "improving-last-mile-coastal-logistics-with-17-ft-and-20-ft-box-trucks",
+   "route": "/improving-last-mile-coastal-logistics-with-17-ft-and-20-ft-box-trucks/",
+   "title": "Improving Last-Mile Coastal Logistics With 17-ft and 20-ft Box Trucks",
+   "date": "2026-03-31T12:43:46"
+  },
+  {
+   "slug": "third-party-inspection-for-manufacturing-companies-in-pakistan",
+   "route": "/third-party-inspection-for-manufacturing-companies-in-pakistan/",
+   "title": "Third-Party Inspection for Manufacturing Companies in Pakistan",
+   "date": "2026-03-31T12:36:10"
+  },
+  {
+   "slug": "the-critical-role-of-third-party-inspection-in-engineering-projects",
+   "route": "/the-critical-role-of-third-party-inspection-in-engineering-projects/",
+   "title": "The Critical Role of Third-Party Inspection in Engineering Projects",
+   "date": "2026-03-11T09:38:19"
+  },
+  {
+   "slug": "end-to-end-logistics-support-for-engineering-projects",
+   "route": "/end-to-end-logistics-support-for-engineering-projects/",
+   "title": "End-to-End Logistics Support for Engineering Projects",
+   "date": "2026-03-11T09:24:21"
+  },
+  {
+   "slug": "why-small-vehicles-are-ideal-for-coastal-belt-transportation",
+   "route": "/why-small-vehicles-are-ideal-for-coastal-belt-transportation/",
+   "title": "Why Small Vehicles Are Ideal for Coastal Belt Transportation",
+   "date": "2026-03-03T12:12:20"
+  },
+  {
+   "slug": "understanding-elevator-inspection-rrequirements-a-complete-guide",
+   "route": "/understanding-elevator-inspection-rrequirements-a-complete-guide/",
+   "title": "Understanding Elevator Inspection Requirements: A Complete Guide",
+   "date": "2026-03-03T12:02:17"
+  },
+  {
+   "slug": "smart-transportation-solutions-for-pakistans-coastal-belt",
+   "route": "/smart-transportation-solutions-for-pakistans-coastal-belt/",
+   "title": "Smart Transportation Solutions for Pakistan’s Coastal Belt",
+   "date": "2026-02-11T16:08:38"
+  },
+  {
+   "slug": "signs-your-equipment-needs-immediate-inspection-or-calibration",
+   "route": "/signs-your-equipment-needs-immediate-inspection-or-calibration/",
+   "title": "Signs Your Equipment Needs Immediate Inspection or Calibration​",
+   "date": "2026-02-11T16:01:48"
+  },
+  {
+   "slug": "common-inspection-failures-that-lead-to-costly-project-delays",
+   "route": "/common-inspection-failures-that-lead-to-costly-project-delays/",
+   "title": "Common Inspection Failures That Lead to Costly Project Delays",
+   "date": "2026-02-02T07:11:23"
+  },
+  {
+   "slug": "calibration-requirements-in-power-plants-and-manufacturing-facilities",
+   "route": "/calibration-requirements-in-power-plants-and-manufacturing-facilities/",
+   "title": "Calibration Requirements in Power Plants and Manufacturing Facilities",
+   "date": "2026-02-02T07:02:08"
+  },
+  {
+   "slug": "the-role-of-third-party-inspection-in-crane-forklift-and-elevator-safety",
+   "route": "/the-role-of-third-party-inspection-in-crane-forklift-and-elevator-safety/",
+   "title": "The Role of Third-Party Inspection in Crane, Forklift, and Elevator Safety",
+   "date": "2026-01-05T07:00:42"
+  },
+  {
+   "slug": "the-role-of-coastal-transport-in-pakistans-export-growth",
+   "route": "/the-role-of-coastal-transport-in-pakistans-export-growth/",
+   "title": "The Role of Coastal Transport in Pakistan’s Export Growth",
+   "date": "2026-01-05T06:46:22"
+  },
+  {
+   "slug": "why-engineering-consultancy-matters-for-industrial-projects-in-pakistan",
+   "route": "/why-engineering-consultancy-matters-for-industrial-projects-in-pakistan/",
+   "title": "Why Engineering Consultancy Matters for Industrial Projects in Pakistan",
+   "date": "2025-12-10T09:05:59"
+  },
+  {
+   "slug": "a-deep-dive-into-calibration-services-offered-by-mh-engineering",
+   "route": "/a-deep-dive-into-calibration-services-offered-by-mh-engineering/",
+   "title": "A Deep Dive into Calibration Services Offered by MH Engineering",
+   "date": "2025-12-03T09:47:17"
+  },
+  {
+   "slug": "how-calibration-inspection-and-logistics-work-together-for-industrial-success",
+   "route": "/how-calibration-inspection-and-logistics-work-together-for-industrial-success/",
+   "title": "How Calibration, Inspection, and Logistics Work Together for Industrial Success",
+   "date": "2025-11-24T19:34:30"
+  },
+  {
+   "slug": "a-comprehensive-guide-to-heavy-equipment-inspections",
+   "route": "/a-comprehensive-guide-to-heavy-equipment-inspections/",
+   "title": "A Comprehensive Guide to Heavy Equipment Inspections!",
+   "date": "2025-03-03T18:56:48"
+  },
+  {
+   "slug": "navigating-the-challenges-pakistans-logistics-industry",
+   "route": "/navigating-the-challenges-pakistans-logistics-industry/",
+   "title": "Navigating the Challenges: Pakistan’s Logistics Industry!",
+   "date": "2025-03-03T18:52:37"
+  },
+  {
+   "slug": "the-role-of-calibration-in-ensuring-quality-control-in-the-manufacturing-sector",
+   "route": "/the-role-of-calibration-in-ensuring-quality-control-in-the-manufacturing-sector/",
+   "title": "The Role of Calibration in Ensuring Quality Control in the Manufacturing Sector!",
+   "date": "2025-03-03T11:17:50"
+  }
+ ],
+ "spam": [
+  "/top-1xbet-promo-codes-ghana-mobile-app-guide-for-bangladeshi-players/",
+  "/nouveau-code-bonus-1xbet-algerie-guide-complet-inscription-et-verification/",
+  "/1xbet-fth-dlyl-lbwns-wlaarwd-ltrhyby-fy-lmrt/",
+  "/1xbet-thmyl-fwry-fy-lmrt-dlyl-shml-llmstkhdmyn/",
+  "/officiel-1xbet-apk-canada-etapes-et-methodes-pour-les-joueurs-algeriens/",
+  "/telecharger-1xbet-en-algerie-guide-complet-et-astuces-pour-l-application-mobile/",
+  "/jack-casino-osterreich-kompletter-guide-zu-bonus-zahlungsmethoden-live-casino-sportwetten-2024/",
+  "/lolo-casino-osterreich-app-und-mobile-guide/",
+  "/1xbet-apk-registration-steps-for-bangladeshi-players/",
+  "/amunra-casino-bonus-app-mobile-guide-fur-osterreichische-spieler/",
+  "/test-post-21b7c6e1-9f57-4fd1-a091-337ea340058b-8a1d37231d21175e/"
+ ]
+}

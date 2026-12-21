@@ -1,0 +1,104 @@
+{
+ "id": 1077,
+ "slug": "market-research",
+ "route": "/market-research/",
+ "title": "MARKET RESEARCH",
+ "modified": "2026-02-01T19:46:29",
+ "seo": {
+  "title": "Market Research Services in Pakistan | MHGroup",
+  "description": "Pakistan market research experts specializing in consumer behavior, surveys, competitor research, and data-backed business insights.",
+  "canonical": "https://mhgroup.com.pk/market-research/",
+  "robots": "index, follow",
+  "ogTitle": "MARKET RESEARCH",
+  "ogDescription": "Pakistan market research experts specializing in consumer behavior, surveys, competitor research, and data-backed business insights.",
+  "ogImage": "/wp-content/uploads/2023/12/Untitled-design-13.png",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-02-01T19:46:29+00:00"
+ },
+ "banner": "/wp-content/uploads/2025/08/Keen-Mustard-branding-tips-tricks-market-research-firms-people-around-table.jpg",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "MARKET RESEARCH"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/12/Untitled-design-13.png",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "MARKET RESEARCH"
+  },
+  {
+   "type": "html",
+   "html": "<p>MH prides in enabling informed decision- making that help in identifying the right customer to achieve maximum results. Our market research including mystery shopping, competitor analysis, advertising research, risk analysis and advanced marketing strategies aid in providing a 360-degree view of the target audience and their behavior. As an industry leader, our use of data and analytics provide insights that help maximize revenue and improve response rates.</p>"
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing",
+     "href": "/mh-marketing/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing & Management Advantage",
+     "href": "/mh-marketing-management-advantage/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing Services",
+     "href": "/mh-marketing-services/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Staffing",
+     "href": "/mh-staffing/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Event Management",
+     "href": "/event-management/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Copywriting & Documentary",
+     "href": "/copywriting-documentary/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Market Research",
+     "href": "/market-research/"
+    }
+   ]
+  }
+ ]
+}

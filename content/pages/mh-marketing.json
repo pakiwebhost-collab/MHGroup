@@ -1,0 +1,104 @@
+{
+ "id": 949,
+ "slug": "mh-marketing",
+ "route": "/mh-marketing/",
+ "title": "Mh Marketing",
+ "modified": "2026-02-01T19:55:31",
+ "seo": {
+  "title": "Mh Marketing - MHGroup",
+  "description": "",
+  "canonical": "https://mhgroup.com.pk/mh-marketing/",
+  "robots": "index, follow",
+  "ogTitle": "Mh Marketing",
+  "ogDescription": "MH Marketing & Management MH Marketing & Management MH, an integrated marketing, and advertising agency is dedicated to raising the trajectory of the client’s growth. Equipped with over two decades of experience and in-house expertise, the network of MH’s client base spreads across the Pakistan and Middle East regions. The range of services and in-depth […]",
+  "ogImage": "/wp-content/uploads/2023/12/MH-Marketing-Management.png",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-02-01T19:55:31+00:00"
+ },
+ "banner": "/wp-content/uploads/2025/08/marketing.webp",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "MH Marketing & Management"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/12/MH-Marketing-Management.png",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "MH Marketing & Management"
+  },
+  {
+   "type": "html",
+   "html": "MH, an integrated marketing, and advertising agency is dedicated to raising the trajectory of the client’s growth. Equipped with over two decades of experience and in-house expertise, the network of MH’s client base spreads across the Pakistan and Middle East regions. The range of services and in-depth knowledge of market analytics ensure that we deliver the best possible results."
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing",
+     "href": "/mh-marketing/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing & Management Advantage",
+     "href": "/mh-marketing-management-advantage/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing Services",
+     "href": "/mh-marketing-services/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Staffing",
+     "href": "/mh-staffing/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Event Management",
+     "href": "/event-management/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Copywriting & Documentary",
+     "href": "/copywriting-documentary/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Market Research",
+     "href": "/market-research/"
+    }
+   ]
+  }
+ ]
+}

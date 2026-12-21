@@ -1,0 +1,131 @@
+{
+ "id": 384,
+ "slug": "project-logistics",
+ "route": "/project-logistics/",
+ "title": "Project Logistics",
+ "modified": "2026-02-01T20:11:37",
+ "seo": {
+  "title": "Project Cargo Handling Service Company In Pakistan",
+  "description": "Expert in heavy lift and project cargo handling service, ensuring safe transport and delivery across Pakistan.",
+  "canonical": "https://mhgroup.com.pk/project-logistics/",
+  "robots": "index, follow",
+  "ogTitle": "Project Logistics",
+  "ogDescription": "Expert in heavy lift and project cargo handling service, ensuring safe transport and delivery across Pakistan.",
+  "ogImage": "/wp-content/uploads/2023/12/Untitled-design-1.png",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-02-01T20:11:37+00:00"
+ },
+ "banner": "/wp-content/uploads/2024/01/logistic_banner.jpg",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Project Logistics"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/12/Untitled-design-1.png",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "Specialized Transport for Heavy and Oversized Cargo"
+  },
+  {
+   "type": "html",
+   "html": "Complex industrial projects demand precise coordination and dependable logistics planning. Our project logistics division manages large-scale, high-value, and oversized shipments that require specialized handling and routing. Every stage, from loading and route planning to on-site delivery, is handled with technical accuracy and strong operational discipline. <h2>Complete Oversized Cargo Coordination</h2> Large shipments such as machinery, turbines, transformers, and plant components require more than just transport. Our team manages route surveys, load securing, and regulatory permissions to keep operations on schedule. Specialized equipment, including multi-axle trailers and hydraulic platforms, is used for heavy hauls across challenging terrains. <h2>Expert Handling for Industrial Projects</h2> <strong>Project logistics services in Pakistan </strong>have grown in demand across the energy, construction, and manufacturing sectors. Our expertise supports industries that depend on accurate scheduling and controlled movement of critical components. Each project is handled with a dedicated logistics plan designed around the cargo’s weight, dimensions, and delivery timeline. Our professionals oversee every step, including packaging, lifting, customs documentation, and final site placement. The process combines precision and adaptability to handle varying project complexities efficiently. <h2>Trusted Partner for Complex Freight Requirements</h2> Among<strong> project cargo companies</strong>, our reputation stands on consistency, safety, and experience. We manage both domestic and cross-border freight operations for long-term infrastructure and industrial developments. Every transport activity is supported through advanced tracking systems, professional route assessments, and careful execution. <h2>Heavy-Duty Solutions for Every Industry</h2> Our <strong>project cargo handling service </strong>is designed for businesses that move large, valuable, or time-sensitive equipment. Whether it involves construction materials, energy components, or manufacturing machinery, our transport network supports complex projects across Pakistan. <h2>Precision and Strength in Every Move</h2> MH Logistics Private Limited delivers dependable project logistics built around safety, accuracy, and timing. From industrial expansion to infrastructure development, we provide the expertise needed for complex cargo transportation handled with complete professionalism."
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Logistics",
+     "href": "/mh-logistics/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Project Logistics",
+     "href": "/project-logistics/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Lifting & Heavy-Duty Equipment",
+     "href": "/lifting-heavy-duty-equipment/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "International Transit Trade",
+     "href": "/international-transit-trade/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Land & Rail Transportation",
+     "href": "/land-rail-transportation/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Freight Forwarding",
+     "href": "/freight-forwarding/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Door-to-Door Logistics",
+     "href": "/door-to-door-logistics/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Custom Clearance",
+     "href": "/custom-clearance/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Warehouse & Distribution",
+     "href": "/warehouse-distribution/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Home Shifting",
+     "href": "/home-shifting/"
+    }
+   ]
+  }
+ ]
+}

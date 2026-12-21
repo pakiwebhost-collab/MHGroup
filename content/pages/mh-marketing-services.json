@@ -1,0 +1,149 @@
+{
+ "id": 515,
+ "slug": "mh-marketing-services",
+ "route": "/mh-marketing-services/",
+ "title": "MH Marketing Services",
+ "modified": "2026-02-01T19:59:14",
+ "seo": {
+  "title": "Best Marketing Services Providers in Pakistan",
+  "description": "Discover the best marketing services in Pakistan. Trusted providers offering marketing, branding, and advertising solutions to boost your business growth.",
+  "canonical": "https://mhgroup.com.pk/mh-marketing-services/",
+  "robots": "index, follow",
+  "ogTitle": "MH Marketing Services",
+  "ogDescription": "Discover the best marketing services in Pakistan. Trusted providers offering marketing, branding, and advertising solutions to boost your business growth.",
+  "ogImage": "/wp-content/uploads/2023/12/Untitled-design-9.png",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-02-01T19:59:14+00:00"
+ },
+ "banner": "/wp-content/uploads/2025/08/what-is-digital-marketing.jpg",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "MH Marketing Services"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/12/Untitled-design-9.png",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "MH Marketing Services"
+  },
+  {
+   "type": "html",
+   "html": "<p>MH Marketing Services is a global provider of integrated consumer insights, targeting, data quality and cross-channel marketing programs. We help organizations intelligently interact with today’s dynamic, empowered and hyper-connected consumers. By coordinating smooth and intelligent interactions across all channels, marketers are able to precisely plan and execute superior brand experiences that deepen customer loyalty, strengthen brand advocacy and maximize profits.</p><p><strong>At MH Marketing &amp; Management we offer complete suite of reliable and consistent services including</strong></p>"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Promoters"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Hostess"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Bouncers"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Permanent and temporary sale staff"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Road shows"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Market intelligence"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Mystery shopping"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Merchandising"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Product launches"
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing",
+     "href": "/mh-marketing/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing & Management Advantage",
+     "href": "/mh-marketing-management-advantage/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing Services",
+     "href": "/mh-marketing-services/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Staffing",
+     "href": "/mh-staffing/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Event Management",
+     "href": "/event-management/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Copywriting & Documentary",
+     "href": "/copywriting-documentary/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Market Research",
+     "href": "/market-research/"
+    }
+   ]
+  }
+ ]
+}

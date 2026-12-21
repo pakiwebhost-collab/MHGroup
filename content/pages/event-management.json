@@ -1,0 +1,104 @@
+{
+ "id": 1025,
+ "slug": "event-management",
+ "route": "/event-management/",
+ "title": "EVENT MANAGEMENT",
+ "modified": "2026-02-01T19:19:59",
+ "seo": {
+  "title": "Event Management in Pakistan | Event Planner In Karachi",
+  "description": "Make your event unforgettable with Pakistan’s leading event planners in Karachi. We manage weddings, concerts, and corporate events flawlessly.",
+  "canonical": "https://mhgroup.com.pk/event-management/",
+  "robots": "index, follow",
+  "ogTitle": "EVENT MANAGEMENT",
+  "ogDescription": "Make your event unforgettable with Pakistan’s leading event planners in Karachi. We manage weddings, concerts, and corporate events flawlessly.",
+  "ogImage": "/wp-content/uploads/2023/12/Untitled-design-11.png",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-02-01T19:19:59+00:00"
+ },
+ "banner": "/wp-content/uploads/2025/08/corporate-event-planning-banner-vector-26683888.jpg",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "EVENT MANAGEMENT"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/12/Untitled-design-11.png",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "EVENT MANAGEMENT"
+  },
+  {
+   "type": "html",
+   "html": "<p>MH offers strategic objective oriented planning, innovative development and design, and execution of events that are tailor-made to make the event memorable and entertaining. Projects are executed with precise integration of diverse creative, technical and production talents to ensure that the result is maximized within the parameters of time and budget. Our services range from complete support for road shows, product sampling, concerts, exhibitions and national and international conferences.</p>"
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing",
+     "href": "/mh-marketing/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing & Management Advantage",
+     "href": "/mh-marketing-management-advantage/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing Services",
+     "href": "/mh-marketing-services/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Staffing",
+     "href": "/mh-staffing/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Event Management",
+     "href": "/event-management/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Copywriting & Documentary",
+     "href": "/copywriting-documentary/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Market Research",
+     "href": "/market-research/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": 999,
+ "slug": "mh-staffing",
+ "route": "/mh-staffing/",
+ "title": "MH Staffing",
+ "modified": "2026-02-01T19:56:31",
+ "seo": {
+  "title": "Affordable Staffing Services in Pakistan",
+  "description": "MH Staffing Pakistan offers tailored staffing and recruitment services, industry experience. Secure qualified sales staff, merchandisers, models, team leads and support teams across sectors in Pakistan.",
+  "canonical": "https://mhgroup.com.pk/mh-staffing/",
+  "robots": "index, follow",
+  "ogTitle": "MH Staffing",
+  "ogDescription": "MH Staffing Pakistan offers tailored staffing and recruitment services, industry experience. Secure qualified sales staff, merchandisers, models, team leads and support teams across sectors in Pakistan.",
+  "ogImage": "/wp-content/uploads/2023/12/Untitled-design-10.png",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-02-01T19:56:31+00:00"
+ },
+ "banner": "/wp-content/uploads/2025/08/hiring-staff-1068x440-1.jpg",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "MH Staffing"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/12/Untitled-design-10.png",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "MH Staffing"
+  },
+  {
+   "type": "html",
+   "html": "The belief in the ability of people is the core philosophy that we adhere to. This enables us to help assign the right person to the right kind of job. The diversity and size of our database guarantee that the staff requirements for each campaign, each job is meticulously scanned, and the right person is in place. Some of our staffing solutions include: permanent and temporary sales staff, merchandisers, models, team leads, entertainers and support staff."
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing",
+     "href": "/mh-marketing/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing & Management Advantage",
+     "href": "/mh-marketing-management-advantage/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Marketing Services",
+     "href": "/mh-marketing-services/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "MH Staffing",
+     "href": "/mh-staffing/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Event Management",
+     "href": "/event-management/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Copywriting & Documentary",
+     "href": "/copywriting-documentary/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Market Research",
+     "href": "/market-research/"
+    }
+   ]
+  }
+ ]
+}

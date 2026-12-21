@@ -1,0 +1,193 @@
+{
+ "id": 777,
+ "slug": "inspection-services",
+ "route": "/inspection-services/",
+ "title": "Inspection Services",
+ "modified": "2026-01-16T21:14:33",
+ "seo": {
+  "title": "Inspection Company in Pakistan | Inspection Service Provider",
+  "description": "We provide trusted inspection services in Pakistan for manufacturing, oil & gas, construction, and more. Detailed reports and expert evaluation.",
+  "canonical": "https://mhgroup.com.pk/inspection-services/",
+  "robots": "index, follow",
+  "ogTitle": "Inspection Services",
+  "ogDescription": "We provide trusted inspection services in Pakistan for manufacturing, oil & gas, construction, and more. Detailed reports and expert evaluation.",
+  "ogImage": "/wp-content/uploads/2023/12/INSPECTION-SERVICES2.png",
+  "ogType": "article",
+  "publishedTime": null,
+  "modifiedTime": "2026-01-16T21:14:33+00:00"
+ },
+ "banner": "/wp-content/uploads/2024/01/inspection_banner.webp",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Inspection Services"
+  },
+  {
+   "type": "image",
+   "src": "/wp-content/uploads/2023/12/INSPECTION-SERVICES2.png",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Why MH Engineering Private Limited?"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "text": "Trusted Inspection Company in Pakistan"
+  },
+  {
+   "type": "html",
+   "html": "<p>MH Engineering Private Limited is a leading<strong> inspection company in Pakistan</strong>, recognized for delivering accurate and professional inspection services to industries nationwide. With a strong reputation for reliability, we provide inspection solutions that meet global standards, supporting safety, compliance, and efficiency across various sectors.</p><h2>Role of Third-Party Inspection</h2><p>As one of the most dependable<strong> third-party inspection companies in Pakistan</strong>, MH Engineering Private Limited serves as an independent authority, offering unbiased evaluations of equipment, machinery, and industrial processes. Independent inspections reduce risks, identify issues, and strengthen operational integrity. Our clients trust us for transparent reporting and reliable results.</p><h2>LEEA Certified Company</h2><p>MH Engineering Private Limited is a<strong> LEEA Certified Company</strong>, reflecting our compliance with international lifting equipment inspection standards. This certification positions us among the most trusted inspection service providers in Pakistan, particularly for lifting and rigging inspections.</p><h2>Wide Range of Inspection Services</h2><p>Our expertise covers a diverse range of industrial inspections, where client-specific requirements are met effectively. MH Engineering Private Limited offers:</p>"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Lifting equipment inspections in line with LEEA guidelines"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Pressure vessel and boiler inspections"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Electrical and mechanical equipment checks"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Non-destructive testing (NDT) solutions"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Safety compliance inspections for industrial sites"
+  },
+  {
+   "type": "html",
+   "html": "<p>Through this broad portfolio, we help organizations operate with confidence, knowing their equipment is safe, compliant, and fully functional.</p>"
+  },
+  {
+   "type": "html",
+   "html": "<h2>Why MH Engineering Private Limited?</h2><p>When searching for reliable<strong> inspection service providers in Pakistan</strong>, MH Engineering Private Limited stands out for several reasons:</p>"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Certified and highly trained inspection professionals"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Compliance with national and international standards"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Transparent reporting and traceable results"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "On-site and laboratory-based inspection services"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Proven expertise across oil & gas, power, construction, and manufacturing sectors"
+  },
+  {
+   "type": "html",
+   "html": "<p>By partnering with MH Engineering Private Limited, clients gain the advantage of independent inspection services that safeguard operations and reduce costly risks.</p>"
+  },
+  {
+   "type": "html",
+   "html": "<h2>Commitment to Safety and Accuracy</h2><p>Our core philosophy is built on precision, safety, and accountability. Each inspection is carried out using advanced techniques and reference standards. As one of the prominent third-party inspection companies in Pakistan, MH Engineering Private Limited prioritizes unbiased evaluations that provide our clients with actionable insights.</p><h2>Join Hands with MH Engineering Private Limited for Inspection Excellence</h2><p>MH Engineering Private Limited has established itself as a reliable inspection company in Pakistan, combining technical knowledge, international certifications, and a client-focused approach. Whether it is lifting inspections as a LEEA Certified Company or comprehensive evaluations across multiple industries, we deliver services that reinforce trust and safety.</p><p>If you are looking for dependable inspection service providers in Pakistan, MH Engineering Private Limited is the name you can rely on. Our team is ready to assist with precise and professional inspection solutions tailored to your industry’s needs.</p>"
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "NDT Inspection",
+     "href": "/ndt-inspection/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Lifting Equipment & Accessories",
+     "href": "/lifting-equipment-accessories-inspection/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Fork Lifter & Mobile Crane Inspection",
+     "href": "/fork-lifter-mobile-crane-inspection/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "OCTG Inspection",
+     "href": "/octg-inspection/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Drop Objects Survey",
+     "href": "/drop-objects-survey/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Drilling Rig Inspection",
+     "href": "/drilling-rig-inspection/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Phase-Array Inspection",
+     "href": "/phase-array-inspection/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Rope Access",
+     "href": "/rope-access/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "text": "Earth Moving Machinery Inspection",
+     "href": "/earth-moving-machinery-inspection/"
+    }
+   ]
+  }
+ ]
+}
