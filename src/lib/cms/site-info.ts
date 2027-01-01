@@ -11,6 +11,8 @@ export type SiteInfo = {
   legalName: string;
   description: string;
   logo: string;
+  favicon: string;
+  faviconBackground: string;
   ogImage: string;
   email: string;
   phones: { label: string }[];
@@ -38,6 +40,8 @@ export const SITE_INFO_DEFAULTS: SiteInfo = {
   legalName: site.legalName,
   description: site.description,
   logo: site.logo,
+  favicon: site.schemaLogo,
+  faviconBackground: "charcoal", // the MH mark is white
   ogImage: site.ogImage,
   email: site.email,
   phones: site.phones.map((p) => ({ label: p.label })),
@@ -82,6 +86,8 @@ export const getSiteInfo = cache(async (): Promise<SiteInfo> => {
       if (v !== "" && v !== null && v !== undefined && !(Array.isArray(v) && !v.length)) (out as Record<string, unknown>)[k] = v;
       else if (k === "instagram" || k === "youtube") (out as Record<string, unknown>)[k] = "";
     }
+    // No image chosen: the MH mark, with the background it needs to be visible.
+    if (!saved.favicon) out.faviconBackground = SITE_INFO_DEFAULTS.faviconBackground;
     return out;
   } catch (e) {
     console.error("[site-info] unavailable:", (e as Error).message);

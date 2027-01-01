@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Poppins } from "next/font/google";
 import { Toaster } from "@/components/ui/sonner";
 import { SITE_URL, site } from "@/lib/site";
+import { getSiteInfo } from "@/lib/cms/site-info";
+import { faviconLinks } from "@/lib/favicon";
 import "./globals.css";
 
 const poppins = Poppins({
@@ -11,20 +13,18 @@ const poppins = Poppins({
   display: "swap",
 });
 
-export const metadata: Metadata = {
+const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: "Engineering Solution & Consultancy Company in Karachi Pakistan", template: `%s - ${site.name}` },
   description: site.description,
   applicationName: site.name,
-  icons: {
-    icon: [
-      { url: "/wp-content/uploads/2024/04/cropped-mh-logo-scaled-1-32x32.png", sizes: "32x32" },
-      { url: "/wp-content/uploads/2024/04/cropped-mh-logo-scaled-1-192x192.png", sizes: "192x192" },
-    ],
-    apple: "/wp-content/uploads/2024/04/cropped-mh-logo-scaled-1-180x180.png",
-  },
   formatDetection: { telephone: true, email: true, address: true },
 };
+
+/** The favicon comes from CMS → Site Info. */
+export async function generateMetadata(): Promise<Metadata> {
+  return { ...metadata, icons: faviconLinks(await getSiteInfo()) };
+}
 
 export const viewport: Viewport = {
   themeColor: "#232323",

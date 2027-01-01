@@ -73,6 +73,12 @@ try {
   assert.match(img.headers.get("content-type") || "", /^image\//, "Image optimisation did not return an image");
   await page("/wp-content/uploads/2023/08/1.webp");
 
+  // The favicon, drawn from the image in CMS → Site Info.
+  const icon = home.match(/href="(\/site-icon\/192\.png\?v=\w+)"/);
+  assert.ok(icon, "No favicon link on the home page");
+  assert.equal((await page(icon[1])).headers.get("content-type"), "image/png");
+  assert.equal((await page("/favicon.ico")).headers.get("content-type"), "image/x-icon");
+
   // SEO plumbing: legacy WordPress redirects and 410 for the removed spam posts.
   await page("/feed/", 308);
   await page("/lolo-casino-osterreich-app-und-mobile-guide/", 410);

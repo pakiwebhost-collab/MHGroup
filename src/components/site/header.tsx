@@ -9,6 +9,7 @@ import { Sheet, SheetClose, SheetContent, SheetHeader, SheetTitle, SheetTrigger 
 import type { MenuItem as NavItem } from "@/lib/cms/data";
 import type { SiteInfo } from "@/lib/cms/site-info";
 import { cn } from "@/lib/utils";
+import { MegaMenu } from "./mega-menu";
 import { FacebookIcon, LinkedinIcon } from "./social-icons";
 
 function isActive(pathname: string, item: NavItem): boolean {
@@ -101,7 +102,7 @@ export function SiteHeader({ menu, info }: { menu: NavItem[]; info: SiteInfo }) 
                   {item.label}
                   {item.children && <ChevronDown className="size-3.5 opacity-70 transition group-hover:rotate-180 group-[.menu-closed]:rotate-0!" aria-hidden />}
                 </Link>
-                {item.children && item.display === "mega" ? <MegaMenu items={item.children} /> : item.children ? <Dropdown items={item.children} /> : null}
+                {item.children && item.display === "mega" ? <MegaMenu items={item.children} pathname={pathname} /> : item.children ? <Dropdown items={item.children} /> : null}
               </li>
             ))}
           </ul>
@@ -135,74 +136,6 @@ function Dropdown({ items }: { items: NavItem[] }) {
           </li>
         ))}
       </ul>
-    </div>
-  );
-}
-
-function MegaMenu({ items }: { items: NavItem[] }) {
-  const [eng, ...others] = items;
-  if (!eng) return null;
-  return (
-    <div className="invisible absolute inset-x-0 top-full z-50 pt-1 opacity-0 transition-all duration-200 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100 group-[.menu-closed]:invisible! group-[.menu-closed]:opacity-0!">
-      <div className="container-site">
-        <div className="grid grid-cols-12 gap-6 rounded-3xl border border-white/10 bg-white p-6 shadow-2xl shadow-navy/30">
-          <div className="col-span-5 rounded-2xl bg-mist p-5">
-            <Link href={eng.href} className="text-base font-semibold text-ink hover:text-maroon">
-              {eng.label}
-            </Link>
-            <p className="mt-1 text-xs text-muted-foreground">{eng.description}</p>
-            <div className="mt-4 grid grid-cols-2 gap-x-4 gap-y-1">
-              {(eng.children ?? []).map((c) => (
-                <div key={c.id} className="py-1">
-                  <Link href={c.href} className="text-sm font-medium text-ink hover:text-maroon">
-                    {c.label}
-                  </Link>
-                  {/* Short sub-lists (e.g. the Elevator page under Maintenance) are listed; long ones show a count. */}
-                  {c.children && c.children.length <= 3 ? (
-                    <ul className="mt-0.5 space-y-0.5">
-                      {c.children.map((g) => (
-                        <li key={g.id}>
-                          <Link href={g.href} className="text-[11px] text-muted-foreground hover:text-maroon">
-                            {g.label}
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  ) : (
-                    c.children && <p className="text-[11px] text-muted-foreground">{c.children.length} specialised services</p>
-                  )}
-                </div>
-              ))}
-            </div>
-          </div>
-          <div className="col-span-7 grid grid-cols-2 gap-x-6 gap-y-5">
-            {others.map((b) => (
-              <div key={b.id}>
-                <Link href={b.href} className="text-sm font-semibold text-ink hover:text-maroon">
-                  {b.label}
-                </Link>
-                <p className="text-[11px] text-muted-foreground">{b.description}</p>
-                <ul className="mt-2 space-y-1">
-                  {(b.children ?? []).slice(0, 4).map((c) => (
-                    <li key={c.id}>
-                      <Link href={c.href} className="text-[13px] text-neutral-600 hover:text-maroon">
-                        {c.label}
-                      </Link>
-                    </li>
-                  ))}
-                  {(b.children?.length ?? 0) > 4 && (
-                    <li>
-                      <Link href={b.href} className="text-[13px] font-medium text-maroon hover:underline">
-                        View all {b.children!.length} →
-                      </Link>
-                    </li>
-                  )}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
     </div>
   );
 }
